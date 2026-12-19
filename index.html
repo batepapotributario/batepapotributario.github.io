@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fcf8ef,#1d0c19);--alt:light-dark(#f3ece0,#2a1224);--ink:light-dark(#33162c,#f6eee4);--soft:light-dark(#6b5563,#cdb9c4);--line:light-dark(#e4d9ca,#43243b);--or:#fc5426;--plum:#33162c;--card:light-dark(#fffdf8,#26101f)}
+:root{color-scheme:light dark;--bg:light-dark(#fcf8ef,#1d0c19);--alt:light-dark(#f3ece0,#2a1224);--ink:light-dark(#33162c,#f6eee4);--soft:light-dark(#6b5563,#cdb9c4);--line:light-dark(#e4d9ca,#43243b);--or:#fc5426;--ord:#c93d17;--ort:light-dark(#b5360f,#ff7a4f);--pt:light-dark(#33162c,#6a3560);--plum:#33162c;--card:light-dark(#fffdf8,#26101f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",Arial,sans-serif;overflow-x:clip}
@@ -18,8 +18,8 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:700;letter-spacing:-.02em}
 h2{font-size:clamp(30px,5vw,44px)}em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:0}
 a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 20px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
-.pri{background:var(--or);color:#fff}.sec{background:var(--plum);color:#fff7ea}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible{outline:3px solid var(--ort);outline-offset:3px}
+.pri{background:var(--ord);color:#fff}.sec{background:var(--plum);color:#fff7ea}
 :root[data-theme=dark] .sec,:root:not([data-theme]) .sec{}
 .lnk{font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -31,7 +31,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92
 header .wrap{display:flex;align-items:center;gap:16px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;line-height:1.05;font-size:17px}
 .logo svg{width:40px;flex:none}
-nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;font-size:16px}nav a:hover{color:var(--or)}
+nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;font-size:16px}nav a:hover{color:var(--ort)}
 .wa{min-height:44px;padding:0 16px;font-size:15px}
 @media(max-width:820px){nav{display:none}.wa{margin-left:auto}}
 </style>
@@ -41,7 +41,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92
 header .wrap{display:flex;align-items:center;gap:16px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;line-height:1.05;font-size:17px}
 .logo svg{width:40px;flex:none}
-nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;font-size:16px}nav a:hover{color:var(--or)}
+nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;font-size:16px}nav a:hover{color:var(--ort)}
 .wa{min-height:44px;padding:0 16px;font-size:15px}
 @media(max-width:820px){nav{display:none}.wa{margin-left:auto}}
 </style>
@@ -67,7 +67,7 @@ nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weigh
 .path h3{font-size:clamp(26px,3.4vw,34px)}.path .sub{margin:8px 0 22px;color:var(--soft)}.path.dark .sub{color:#d9c3cf}
 .steps{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:16px}
 .steps li{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}
-.steps i{font-style:normal;width:38px;height:38px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps i{font-style:normal;width:38px;height:38px;border-radius:50%;background:var(--ord);color:#fff;display:grid;place-items:center;font-weight:700}
 .path.dark .steps i{background:#fff7ea;color:var(--plum)}
 .note{font-size:15px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px;margin:0 0 10px}.path.dark .note{color:#d9c3cf;border-color:#55304a}
 .path .btn{margin-top:auto;align-self:flex-start}
@@ -83,6 +83,28 @@ nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weigh
 .links{display:flex;gap:22px;flex-wrap:wrap}
 .proof{margin-top:28px;padding:20px;border:1px dashed var(--line);border-radius:18px;font-size:15px;color:var(--soft)}
 @media(max-width:820px){.bio{padding:52px 0}.photo{max-width:260px;aspect-ratio:4/5}.photo span{font-size:84px}}
+.art{padding:40px 0 64px}.art .wrap{max-width:760px}
+.art .back{display:block;width:max-content;margin-bottom:22px;font-weight:700;text-decoration:none;color:var(--ort)}
+.art h1{font-size:clamp(32px,5vw,48px);letter-spacing:-.03em;line-height:1.1;margin:10px 0 10px}
+.art .meta{font-size:14px;color:var(--soft);margin:0 0 22px}
+.art .lead{font-size:clamp(18px,2.2vw,20px);margin:0 0 8px}
+.art h2{font-size:clamp(22px,3vw,27px);margin:34px 0 12px}
+.art ul,.art ol{padding-left:22px;margin:0}.art li{margin:0 0 12px;line-height:1.6}.art p{line-height:1.65}
+.art .next{margin:34px 0 0;padding:18px 20px;border-left:5px solid var(--or);background:var(--card);border:1px solid var(--line);border-left:5px solid var(--or);border-radius:16px}
+.art .src{margin:34px 0 0;padding-top:22px;border-top:1px solid var(--line)}.art .src h3{font-size:19px;margin:0 0 12px}
+.art .src li{font-size:15px}.art .src a{color:var(--ink)}
+.pyr{margin:22px 0 26px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:20px}.pyr svg{display:block;width:100%;max-width:520px;height:auto;margin:0 auto}
+.pyr2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 26px}.pyr2 .pyr{margin:0}.pyr figcaption{font-size:17px;margin:0 0 6px}.pyr p{font-size:15px;line-height:1.55;margin:10px 0 0}
+@media(max-width:700px){.pyr2{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 0}.two .box{border-radius:20px;padding:20px 20px 8px;border:1px solid var(--line);background:var(--card)}
+.two .box h3{font-size:20px;margin:0 0 12px}.two .c{border-top:6px solid #b5360f}.two .e{border-top:6px solid var(--ink)}.two li{font-size:16px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.art .next h3{font-size:20px;margin:0 0 8px}.art .next p{margin:0 0 16px}.art .next .btn{display:inline-flex}
+.share{margin:28px 0 0;padding:16px 0;border-top:1px solid var(--line)}.share b{display:block;margin-bottom:10px}
+.sh{display:flex;flex-wrap:wrap;gap:10px}.sh a,.sh button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.sh a:hover,.sh button:hover{border-color:var(--ort);color:var(--ort)}.shmsg{display:block;margin-top:8px;font-size:14px;color:var(--soft);min-height:1em}
+.art .disc{font-size:14px;color:var(--soft);margin-top:22px}
+a.card:not(.reel){color:inherit}a.card:hover h3{text-decoration:underline}
 </style>
 <style>
 .cont{background:var(--alt);padding:72px 0}
@@ -91,11 +113,11 @@ nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weigh
 .card{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;text-decoration:none}
 .card svg{display:block;width:100%;height:auto}
 .card div{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.tag{font-size:13px;font-weight:700;color:var(--or)}
+.tag{font-size:14px;font-weight:700;color:var(--ort)}
 .card h3{font-size:19px;line-height:1.25;letter-spacing:-.01em}
-.card small{font-size:13px;color:var(--soft);margin-top:auto}
-.reel{background:var(--or);color:#fff;border-color:var(--or)}.reel .tag{color:#fff}.reel small{color:#ffe3d6}
-.reel .play{aspect-ratio:440/245;display:grid;place-items:center;background:#e2441a}
+.card small{font-size:14px;color:var(--soft);margin-top:auto}
+.reel{background:var(--ord);color:#fff;border-color:var(--ord)}.reel .tag{color:#fff}.reel small{color:#fff}
+.reel .play{aspect-ratio:440/245;display:grid;place-items:center;background:#a8320f}
 .play b{width:70px;height:70px;border-radius:50%;background:#fff;display:grid;place-items:center}
 @media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.cont{padding:52px 0}.grid4{grid-template-columns:1fr}}
@@ -105,7 +127,7 @@ nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weigh
 .comm .grid2{gap:18px}
 .mini{border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px}
 .mini h3{font-size:24px}.mini p{margin:0;color:var(--soft)}.mini .lnk{align-self:flex-start;margin-top:6px}
-.mini .ic{width:44px;height:44px;border-radius:12px;background:var(--alt);display:grid;place-items:center;color:var(--or)}
+.mini .ic{width:44px;height:44px;border-radius:12px;background:var(--alt);display:grid;place-items:center;color:var(--ort)}
 </style>
 <style>
 .end{background:var(--plum);color:#f6eee4;padding:76px 0;text-align:center}
@@ -115,24 +137,24 @@ nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weigh
 <style>
 footer{padding:36px 0 44px;font-size:15px;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center}
-footer .logo{color:var(--ink);margin-right:auto}footer a{text-decoration:none}footer a:hover{color:var(--or)}
+footer .logo{color:var(--ink);margin-right:auto}footer a{text-decoration:none}footer a:hover{color:var(--ort)}
 footer details{flex-basis:100%;border-top:1px solid var(--line);padding-top:16px}
 footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center}
 </style>
 <style>
 [data-view]{display:none}[data-view].on{display:block}
 .rec{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--or);border-radius:16px;padding:14px 18px;margin:20px 0 0;max-width:34em;font-size:16px}
-.rec b{color:var(--or)}
+.rec b{color:var(--ort)}
 .teaser{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}.teaser.dark{background:var(--plum);color:#f6eee4;border-color:var(--plum)}
-.teaser h3{font-size:clamp(26px,3.4vw,34px)}.teaser p{margin:0;color:var(--soft)}.teaser.dark p{color:#d9c3cf}
-.teaser .go{margin-top:auto;font-weight:700;color:var(--or);text-decoration:none}
+.teaser h3{font-size:clamp(26px,3.4vw,34px)}.teaser p{margin:0;color:var(--soft)}.teaser.dark p{color:#d9c3cf}.teaser.dark .go{color:#ff7a4f}
+.teaser .go{margin-top:auto;font-weight:700;color:var(--ort);text-decoration:none}
 .vhero{padding:56px 0 40px}.vhero h1{font-size:clamp(40px,6.4vw,72px);letter-spacing:-.035em;max-width:14em}.vhero h1 em{color:var(--or)}
 .vhero p.lead{font-size:clamp(18px,2.2vw,21px);color:var(--soft);max-width:32em;margin:20px 0 26px}
-.kick{display:inline-block;font-weight:700;color:var(--or);margin-bottom:14px;font-size:16px}
+.kick{display:inline-block;font-weight:700;color:var(--ort);margin-bottom:14px;font-size:16px}
 .sec2{padding:64px 0}.sec2.alt{background:var(--alt)}
 .big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .big3 div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
-.big3 i{font-style:normal;width:42px;height:42px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:14px}
+.big3 i{font-style:normal;width:42px;height:42px;border-radius:50%;background:var(--ord);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:14px}
 .big3 h3{font-size:21px;margin-bottom:6px}.big3 p{margin:0;color:var(--soft)}
 .hl{background:var(--plum);color:#f6eee4;border-radius:28px;padding:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
 .hl h2 em{color:var(--or)}.hl p{margin:0;color:#e3d2dc;font-size:18px}
@@ -187,22 +209,22 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
 <section class="cont"><div class="wrap">
  <div class="top"><h2>Conteúdos <em>curtos e diretos</em></h2><a class="lnk" href="https://www.instagram.com/batepapotributario/">Ver todos no Instagram</a></div>
  <div class="grid4">
-  <a class="card reel" href="https://www.instagram.com/batepapotributario/reels/">
-   <span class="play" aria-hidden="true"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#e2441a"/></svg></b></span>
-   <div><span class="tag">Reels</span><h3>Vídeos de 30 segundos sobre o que muda na prática</h3><small>Assistir no Instagram</small></div>
+  <a class="card reel" href="https://www.instagram.com/reel/DeibnuNtSxt/" target="_blank" rel="noopener">
+   <span class="play" aria-hidden="true"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#a8320f"/></svg></b></span>
+   <div><span class="tag">Reels</span><h3>CBS e IBS: a regulamentação da Reforma Tributária</h3><small>Assistir o vídeo no Instagram</small></div>
   </a>
-  <article class="card">
+  <a class="card" href="#artigo-cadastros">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#e7dfd1"><g transform="translate(219 121) scale(.78) rotate(-13)"><g fill="#431837" stroke="#e7dfd1" stroke-width="1.5"><rect x="-122" y="-56" width="174" height="174" rx="6"/><rect x="-108" y="-68" width="174" height="174" rx="6"/><rect x="-94" y="-80" width="174" height="174" rx="6"/><rect x="-80" y="-92" width="174" height="174" rx="6"/><rect x="-66" y="-104" width="174" height="174" rx="6"/><rect x="-59" y="-110" width="174" height="174" rx="6"/></g><g transform="translate(36 -21)" fill="#fa5023"><path d="M-63 49L39 -62H63L-39 49Z"/><circle cx="-35" cy="-35" r="25"/><circle cx="34" cy="24" r="25"/></g></g></svg>
-   <div><span class="tag">Reforma Tributária</span><h3>IBS e CBS: por onde começar a revisão dos cadastros?</h3><small>Em breve no site</small></div>
-  </article>
-  <article class="card">
+   <div><span class="tag">Reforma Tributária</span><h3>IBS e CBS: por onde começar a revisão dos cadastros?</h3><small>Ler matéria →</small></div>
+  </a>
+  <a class="card" href="#artigo-parceria-contabil">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#edd7be"><circle cx="265" cy="116" r="98" fill="#ffdfac"/><g fill="none" stroke="#361729" stroke-width="3"><path d="M75 214V132a79 79 0 0 1 158 0v82"/><path d="M87 214V132a79 79 0 0 1 158 0v82"/><path d="M99 214V132a79 79 0 0 1 158 0v82"/><path d="M111 214V132a79 79 0 0 1 158 0v82"/><path d="M123 214V132a79 79 0 0 1 158 0v82"/><path d="M135 214V132a79 79 0 0 1 158 0v82"/><path d="M147 214V132a79 79 0 0 1 158 0v82"/></g><circle cx="235" cy="88" r="34" fill="#361729"/><path d="M172 214V189a63 63 0 0 1 126 0V214Z" fill="#361729"/></svg>
-   <div><span class="tag">Gestão contábil</span><h3>Como conduzir uma reunião de revisão fiscal com o cliente</h3><small>Em breve no site</small></div>
-  </article>
-  <article class="card">
+   <div><span class="tag">Gestão tributária</span><h3>Contabilidade e escritório tributário: quem faz o quê</h3><small>Ler matéria →</small></div>
+  </a>
+  <a class="card" href="#artigo-industria">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#38152f"><g fill="#ff7038"><path d="M49 203V105L146 46V203Z"/><path d="M146 203V105L243 46V203Z"/><path d="M243 203V105L340 46V203Z"/></g><g stroke="#38152f" stroke-width="2" class="ln"></g><path d="M340 203V36h33v167" fill="#f1dfc9"/><path d="M49 178H373" stroke="#38152f" stroke-width="12"/></svg>
-   <div><span class="tag">Indústria</span><h3>Do pedido à nota fiscal: o que conferir na indústria</h3><small>Em breve no site</small></div>
-  </article>
+   <div><span class="tag">Indústria</span><h3>Do pedido à nota fiscal: o que conferir na indústria</h3><small>Ler matéria →</small></div>
+  </a>
  </div>
 </div></section>
 <section class="comm"><div class="wrap">
@@ -276,22 +298,22 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
 <section class="cont"><div class="wrap">
  <div class="top"><h2>Conteúdos <em>para empresários</em></h2><a class="lnk" href="https://www.instagram.com/batepapotributario/">Ver todos no Instagram</a></div>
  <div class="grid4">
-  <a class="card reel" href="https://www.instagram.com/batepapotributario/reels/">
-   <span class="play" aria-hidden="true"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#e2441a"/></svg></b></span>
-   <div><span class="tag">Reels</span><h3>Vídeos de 30 segundos sobre o que muda na prática</h3><small>Assistir no Instagram</small></div>
+  <a class="card reel" href="https://www.instagram.com/reel/DeibnuNtSxt/" target="_blank" rel="noopener">
+   <span class="play" aria-hidden="true"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#a8320f"/></svg></b></span>
+   <div><span class="tag">Reels</span><h3>CBS e IBS: a regulamentação da Reforma Tributária</h3><small>Assistir o vídeo no Instagram</small></div>
   </a>
-  <article class="card">
+  <a class="card" href="#artigo-cadastros">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#e7dfd1"><g transform="translate(219 121) scale(.78) rotate(-13)"><g fill="#431837" stroke="#e7dfd1" stroke-width="1.5"><rect x="-122" y="-56" width="174" height="174" rx="6"/><rect x="-108" y="-68" width="174" height="174" rx="6"/><rect x="-94" y="-80" width="174" height="174" rx="6"/><rect x="-80" y="-92" width="174" height="174" rx="6"/><rect x="-66" y="-104" width="174" height="174" rx="6"/><rect x="-59" y="-110" width="174" height="174" rx="6"/></g><g transform="translate(36 -21)" fill="#fa5023"><path d="M-63 49L39 -62H63L-39 49Z"/><circle cx="-35" cy="-35" r="25"/><circle cx="34" cy="24" r="25"/></g></g></svg>
-   <div><span class="tag">Reforma Tributária</span><h3>IBS e CBS: por onde começar a revisão dos cadastros?</h3><small>Em breve no site</small></div>
-  </article>
-  <article class="card">
+   <div><span class="tag">Reforma Tributária</span><h3>IBS e CBS: por onde começar a revisão dos cadastros?</h3><small>Ler matéria →</small></div>
+  </a>
+  <a class="card" href="#artigo-parceria-contabil">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#edd7be"><circle cx="265" cy="116" r="98" fill="#ffdfac"/><g fill="none" stroke="#361729" stroke-width="3"><path d="M75 214V132a79 79 0 0 1 158 0v82"/><path d="M87 214V132a79 79 0 0 1 158 0v82"/><path d="M99 214V132a79 79 0 0 1 158 0v82"/><path d="M111 214V132a79 79 0 0 1 158 0v82"/><path d="M123 214V132a79 79 0 0 1 158 0v82"/><path d="M135 214V132a79 79 0 0 1 158 0v82"/><path d="M147 214V132a79 79 0 0 1 158 0v82"/></g><circle cx="235" cy="88" r="34" fill="#361729"/><path d="M172 214V189a63 63 0 0 1 126 0V214Z" fill="#361729"/></svg>
-   <div><span class="tag">Gestão contábil</span><h3>Como conduzir uma reunião de revisão fiscal com o cliente</h3><small>Em breve no site</small></div>
-  </article>
-  <article class="card">
+   <div><span class="tag">Gestão tributária</span><h3>Contabilidade e escritório tributário: quem faz o quê</h3><small>Ler matéria →</small></div>
+  </a>
+  <a class="card" href="#artigo-industria">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#38152f"><g fill="#ff7038"><path d="M49 203V105L146 46V203Z"/><path d="M146 203V105L243 46V203Z"/><path d="M243 203V105L340 46V203Z"/></g><g stroke="#38152f" stroke-width="2" class="ln"></g><path d="M340 203V36h33v167" fill="#f1dfc9"/><path d="M49 178H373" stroke="#38152f" stroke-width="12"/></svg>
-   <div><span class="tag">Indústria</span><h3>Do pedido à nota fiscal: o que conferir na indústria</h3><small>Em breve no site</small></div>
-  </article>
+   <div><span class="tag">Indústria</span><h3>Do pedido à nota fiscal: o que conferir na indústria</h3><small>Ler matéria →</small></div>
+  </a>
  </div>
 </div></section>
 <section class="end"><div class="wrap">
@@ -300,6 +322,160 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
  <div class="ctas"><a class="btn pri" data-wa="empresa" href="#">Quero conversar</a></div>
 </div></section>
 </div>
+<div data-view="artigo-cadastros">
+<article class="art"><div class="wrap">
+ <a class="back" href="#inicio">← Voltar</a>
+ <span class="tag">Reforma Tributária</span>
+ <h1>IBS e CBS: por onde começar a revisão dos cadastros?</h1>
+ <p class="meta">Atualizado em 19/12/2026 · leitura de 4 minutos</p>
+ <p class="lead">Em 1º de janeiro de 2027, a CBS entra no lugar do PIS e da Cofins. O cadastro de produtos e serviços da sua empresa já está pronto pra isso?</p>
+
+ <h2>O que já está decidido</h2>
+ <ul>
+  <li><b>A data:</b> a CBS começa a valer em 1º/01/2027. Nesse dia, o PIS e a Cofins deixam de existir, e o IPI fica zerado para quase todos os produtos.</li>
+  <li><b>A alíquota:</b> o Senado fixou a alíquota de referência da CBS em 10,5% para 2027. Em 2027 e 2028, a CBS fica 0,1 ponto menor para abrir espaço ao IBS. Na prática: CBS-padrão de 10,4% e IBS de 0,1%.</li>
+  <li><b>A nota fiscal:</b> desde 3/08/2026, a NF-e e a NFC-e precisam trazer os campos do IBS e da CBS. Empresas do Simples Nacional têm regra própria.</li>
+  <li><b>O código de cada item:</b> cada produto ou serviço na nota leva dois códigos novos. O CST diz a situação tributária (tributado, alíquota reduzida, isento…). O cClassTrib aponta a regra da lei que se aplica ao item.</li>
+ </ul>
+
+ <h2>Por onde começar a revisão</h2>
+ <ol>
+  <li><b>NCM e descrição dos produtos.</b> É a partir do NCM que se identifica se o item tem alíquota reduzida ou zero. NCM errado leva a código errado.</li>
+  <li><b>CST e cClassTrib de cada item.</b> Confira se o sistema já tem os dois campos preenchidos e se eles batem com a tabela oficial mais recente.</li>
+  <li><b>Itens com tratamento diferente.</b> Muitos itens têm alíquota reduzida ou zero. Separe esses itens e confira um por um.</li>
+  <li><b>Clientes e fornecedores.</b> Empresas do Simples podem escolher pagar a CBS e o IBS fora do DAS. Isso muda o crédito de quem compra delas. Vale saber quem fez essa escolha.</li>
+  <li><b>Uma nota de teste.</b> Emita uma nota em ambiente de teste e confira se os campos saem certos antes de virar o ano.</li>
+ </ol>
+
+ <h2>O que ainda está em aberto</h2>
+ <ul>
+  <li>A tabela de códigos (cClassTrib) continua sendo atualizada pela Receita e pelo Comitê Gestor do IBS. O cadastro precisa acompanhar.</li>
+  <li>A troca de uma nota emitida com erro foi prevista no regulamento, mas ainda depende de um ato conjunto da Receita Federal e do Comitê Gestor.</li>
+  <li>A alíquota de 2028 será recalculada com base na arrecadação de 2027.</li>
+ </ul>
+
+ <div class="next"><h3>Próximo passo: uma conversa</h3><p>Antes de mexer no cadastro, vale uma conversa para alinhar onde a empresa está: o que já foi revisado, quais estudos já foram feitos e se já existe um diagnóstico tributário. Na conversa inicial, a gente entende se a empresa já tomou algum crédito, em quais períodos e com quais teses, para não haver duplicidade. Tudo fica documentado desde o começo, e o diagnóstico tributário não tem custo. Se você é contador, a conversa pode ser com você e o seu cliente juntos.</p><a class="btn pri" data-wa="artigo" href="#">Conversar com o Thiago</a></div>
+
+ <div class="share"><b>Compartilhar</b><div class="sh"><a data-s="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-s="fb" href="#" target="_blank" rel="noopener">Facebook</a><button type="button" data-s="ig">Instagram</button><button type="button" data-s="copy">Copiar link</button></div><small class="shmsg" aria-live="polite"></small></div>
+ <div class="src"><h3>Fontes</h3><ul>
+  <li><a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria" target="_blank" rel="noopener">Ministério da Fazenda: cartilha da Receita Federal sobre a CBS (18/12/2026)</a></li>
+  <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027" target="_blank" rel="noopener">Agência Brasil: Senado aprova CBS de 10,5% para 2027 (09/12/2026)</a></li>
+  <li><a href="https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf" target="_blank" rel="noopener">Receita Federal e Comitê Gestor do IBS: Ato Conjunto RFB/CGIBS nº 4/2026 (cronograma das notas fiscais)</a></li>
+  <li><a href="https://www.nfe.fazenda.gov.br/portal/" target="_blank" rel="noopener">Portal Nacional da NF-e: Informe Técnico 2025.002 (tabelas de CST e cClassTrib)</a></li>
+  <li><a href="https://legis.senado.leg.br/norma/44503082" target="_blank" rel="noopener">Senado Federal (base de normas): Decreto nº 13.194/2026, que alterou o regulamento da CBS</a></li>
+ </ul></div>
+ <p class="disc">Conteúdo informativo. Cada empresa precisa analisar o próprio caso com a contabilidade.</p>
+</div></article>
+</div>
+
+<div data-view="artigo-parceria-contabil">
+<article class="art"><div class="wrap">
+ <a class="back" href="#inicio">← Voltar</a>
+ <span class="tag">Gestão tributária</span>
+ <h1>Contabilidade e escritório tributário: quem faz o quê</h1>
+ <p class="meta">Atualizado em 19/12/2026 · leitura de 5 minutos</p>
+ <p class="lead">Se a sua empresa já tem contabilidade, para que conversar com um escritório tributário? A resposta curta: os dois olham para os mesmos tributos, mas de lugares diferentes. E um completa o outro.</p>
+
+ <h2>A pirâmide das normas</h2>
+ <p>No Direito, as regras seguem uma hierarquia, conhecida como pirâmide de Kelsen, em referência ao jurista Hans Kelsen e à obra <i>Teoria Pura do Direito</i>. No topo está a Constituição. Abaixo vêm as leis complementares e as leis, depois os decretos e, na base, os atos da Receita Federal, como instruções normativas e soluções de consulta. Uma regra de baixo precisa respeitar as de cima. No caso dos tributos, o Código Tributário Nacional lista o que forma a “legislação tributária”: leis, tratados, decretos e normas complementares, como os atos da Receita (CTN, arts. 96 e 100).</p><p>A contabilidade e o escritório olham para a mesma pirâmide, mas começam a leitura por pontas diferentes:</p>
+
+ <div class="pyr2">
+ <figure class="pyr"><figcaption><b>Como a contabilidade lê</b></figcaption><svg viewBox="0 0 320 300" role="img" aria-hidden="true"><g font-family="DM Sans,system-ui,sans-serif" font-size="11" text-anchor="middle"><path d="M140.0 18 H196.0 L218.8 66 H117.2 Z" style="fill:var(--pt)"/><text x="168" y="46" fill="#fff">Constituição</text><path d="M115.3 70 H220.7 L241.6 114 H94.4 Z" fill="#5b2a4e"/><text x="168" y="94" fill="#fff">Leis complementares</text><path d="M92.5 118 H243.5 L264.3 162 H71.7 Z" fill="#7f4370"/><text x="168" y="142" fill="#fff">Leis</text><path d="M69.8 166 H266.2 L287.1 210 H48.9 Z" fill="#b5360f"/><text x="168" y="190" fill="#fff">Decretos e regulamentos</text><path d="M47.0 214 H289.0 L308.0 254 H28.0 Z" fill="#fc5426" style="stroke:var(--ink);stroke-width:3"/><text x="168" y="236" fill="#fff" font-weight="700">Atos da Receita Federal</text></g><g fill="none" stroke-width="3" stroke-linecap="round" style="stroke:var(--ink)"><path d="M22 248 V40"/><path d="M15 50 L22 38 L29 50"/></g><text x="160" y="284" font-family="DM Sans,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle" style="fill:var(--ort)">Começa pelo ato da Receita</text></svg>
+  <p>Parte da orientação da Receita Federal e aplica no dia a dia. Faz sentido: quem segue os atos normativos da Receita fica protegido de multa, juros e correção (CTN, art. 100, parágrafo único).</p></figure>
+ <figure class="pyr"><figcaption><b>Como o escritório tributário lê</b></figcaption><svg viewBox="0 0 320 300" role="img" aria-hidden="true"><g font-family="DM Sans,system-ui,sans-serif" font-size="11" text-anchor="middle"><path d="M140.0 18 H196.0 L218.8 66 H117.2 Z" style="fill:var(--pt);stroke:var(--ink);stroke-width:3"/><text x="168" y="46" fill="#fff" font-weight="700">Constituição</text><path d="M115.3 70 H220.7 L241.6 114 H94.4 Z" fill="#5b2a4e"/><text x="168" y="94" fill="#fff">Leis complementares</text><path d="M92.5 118 H243.5 L264.3 162 H71.7 Z" fill="#7f4370"/><text x="168" y="142" fill="#fff">Leis</text><path d="M69.8 166 H266.2 L287.1 210 H48.9 Z" fill="#b5360f"/><text x="168" y="190" fill="#fff">Decretos e regulamentos</text><path d="M47.0 214 H289.0 L308.0 254 H28.0 Z" fill="#fc5426"/><text x="168" y="236" fill="#fff">Atos da Receita Federal</text></g><g fill="none" stroke-width="3" stroke-linecap="round" style="stroke:var(--ink)"><path d="M22 30 V244"/><path d="M15 234 L22 246 L29 234"/></g><text x="160" y="284" font-family="DM Sans,system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle" style="fill:var(--ort)">Começa pela Constituição</text></svg>
+  <p>Parte da Constituição e das leis e confere se as regras de baixo respeitam as de cima. Um decreto não pode ir além da lei (CTN, art. 99), e nenhuma lesão a direito pode ser afastada da análise da Justiça (Constituição, art. 5º, XXXV).</p></figure>
+</div>
+
+ <div class="two">
+  <div class="box c"><h3>Contabilidade</h3><ul>
+   <li>Apura e paga os tributos do mês.</li>
+   <li>Entrega as declarações e cuida das notas.</li>
+   <li>Segue o que a Receita Federal orienta: instruções normativas, soluções de consulta, manuais.</li>
+   <li>O foco é estar em dia e evitar autuação.</li>
+  </ul></div>
+  <div class="box e"><h3>Escritório tributário</h3><ul>
+   <li>Confere se a regra aplicada respeita a lei e a Constituição.</li>
+   <li>Acompanha as decisões do STF e do STJ, inclusive a modulação, que define a partir de quando uma decisão vale. Cabe ao STF a guarda da Constituição (art. 102), e a lei permite que ele limite os efeitos de uma decisão no tempo, por dois terços dos ministros (Lei 9.868/1999, art. 27).</li>
+   <li>Avalia caminhos na Justiça ou no processo administrativo, incluindo ações coletivas de associações.</li>
+   <li>O foco é identificar o que pode estar sendo cobrado a mais.</li>
+  </ul></div>
+ </div>
+
+ <h2>Por que os dois não brigam</h2>
+ <p>A contabilidade não pode deixar de seguir a orientação da Receita por conta própria. Se a regra parece errada, o caminho para discutir é a Justiça ou o processo administrativo, e é aí que entra o escritório. Quando há uma decisão favorável, a contabilidade volta a ser peça-chave: são os dados dela que mostram o que foi pago e como aplicar a decisão daqui para frente.</p>
+
+ <h2>Um exemplo real de por que o tempo importa</h2>
+ <p>Em 15/03/2017, o STF decidiu que o ICMS não entra na base do PIS e da Cofins (Tema 69). Em 13/05/2021, ao julgar os embargos, o Supremo modulou a decisão: ela vale a partir de 15/03/2017, ressalvadas as ações e os pedidos administrativos protocolados até essa data. Ou seja, quem já estava discutindo o tema antes ficou numa situação diferente de quem entrou depois.</p>
+ <p>Situação parecida está aberta hoje: em 21/10/2026, o STF decidiu que o ISS não entra na base do PIS e da Cofins (Tema 118). Até a data desta matéria, os efeitos da decisão no tempo ainda não foram definidos.</p>
+
+ <h2>E as associações?</h2>
+ <p>A Constituição permite que associações entrem com mandado de segurança coletivo em defesa dos seus associados. Por isso, faz parte do trabalho do escritório verificar se já existe uma ação coletiva que possa alcançar a empresa e quais são os requisitos.</p>
+
+ <div class="next"><h3>Próximo passo: uma conversa</h3><p>Contabilidade e escritório funcionam melhor juntos. Uma conversa ajuda a ver o que já foi feito e onde ainda pode haver espaço para complementar o trabalho da contabilidade, sem refazer nada. Na conversa inicial, a gente entende se a empresa já tomou algum crédito, em quais períodos e com quais teses, para não haver duplicidade. Tudo fica documentado desde o começo, e o diagnóstico tributário não tem custo. Se você é contador, a conversa pode ser com você e o seu cliente juntos.</p><a class="btn pri" data-wa="artigo" href="#">Conversar com o Thiago</a></div>
+
+ <div class="share"><b>Compartilhar</b><div class="sh"><a data-s="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-s="fb" href="#" target="_blank" rel="noopener">Facebook</a><button type="button" data-s="ig">Instagram</button><button type="button" data-s="copy">Copiar link</button></div><small class="shmsg" aria-live="polite"></small></div>
+ <div class="src"><h3>Fontes</h3><ul>
+  <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">Planalto: Código Tributário Nacional (Lei 5.172/1966), arts. 96, 99 e 100</a></li>
+  <li><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Planalto: Constituição Federal, art. 5º, XXXV e LXX, e art. 102</a></li>
+  <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm" target="_blank" rel="noopener">Planalto: Lei 9.868/1999, art. 27 (modulação de efeitos)</a></li>
+  <li>Hans Kelsen, <i>Teoria Pura do Direito</i> (hierarquia das normas)</li>
+  <li><a href="https://noticias.stf.jus.br/?p=41643" target="_blank" rel="noopener">STF: inclusão do ICMS na base de cálculo do PIS/Cofins é inconstitucional (15/03/2017)</a></li>
+  <li><a href="https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=465885" target="_blank" rel="noopener">STF: Plenário decide excluir ICMS da base de cálculo do PIS/Cofins a partir de 2017 (13/05/2021)</a></li>
+  <li><a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/decisoes-vinculantes-do-stf-e-do-stj-repercussao-geral-e-recursos-repetitivos" target="_blank" rel="noopener">Receita Federal: decisões vinculantes do STF e do STJ</a></li>
+ </ul></div>
+ <p class="disc">Conteúdo informativo. Cada empresa precisa analisar o próprio caso com a contabilidade e, quando for o caso, com assessoria jurídica.</p>
+</div></article>
+</div>
+
+<div data-view="artigo-industria">
+<article class="art"><div class="wrap">
+ <a class="back" href="#inicio">← Voltar</a>
+ <span class="tag">Indústria</span>
+ <h1>Do pedido à nota fiscal: o que conferir na indústria</h1>
+ <p class="meta">Atualizado em 19/12/2026 · leitura de 4 minutos</p>
+ <p class="lead">Na indústria, um erro no cadastro vira erro em cada nota emitida. Com a CBS começando em 1º/01/2027, vale seguir o caminho do pedido até a nota e conferir cada etapa.</p>
+
+ <h2>1. No pedido</h2>
+ <p>Confira quem é o cliente: empresa do regime regular, do Simples ou consumidor final. Isso muda o crédito que ele terá e, muitas vezes, a negociação de preço.</p>
+
+ <h2>2. No cadastro do produto</h2>
+ <ul>
+  <li><b>NCM correto:</b> é a partir dele que se identifica alíquota reduzida, alíquota zero ou outro tratamento.</li>
+  <li><b>CST e cClassTrib:</b> os dois códigos do IBS e da CBS precisam estar em cada item, de acordo com a tabela oficial mais recente.</li>
+  <li><b>IPI:</b> a partir de 2027, o IPI fica zerado para quase todos os produtos. Confira se o seu produto está entre as exceções.</li>
+ </ul>
+
+ <h2>3. No faturamento</h2>
+ <ul>
+  <li>Desde 3/08/2026, a NF-e precisa trazer os campos do IBS e da CBS.</li>
+  <li>Em 02/12/2026, o regulamento da CBS foi atualizado (Decreto nº 13.194/2026), com ajustes no momento em que o fornecimento de bens é considerado feito e nas regras de pagamento antecipado. Vale conferir com a contabilidade como isso afeta o seu faturamento.</li>
+  <li>Brindes e doações também tiveram regras esclarecidas no mesmo decreto.</li>
+ </ul>
+
+ <h2>4. No estoque</h2>
+ <p>O regulamento prevê controle dos créditos presumidos sobre os estoques existentes quando a CBS começar. Ter o estoque de 31/12 bem levantado ajuda nessa etapa.</p>
+
+ <h2>O que ainda está em aberto</h2>
+ <ul>
+  <li>A troca de nota emitida com erro depende de um ato conjunto da Receita Federal e do Comitê Gestor.</li>
+  <li>A tabela de códigos segue em atualização.</li>
+  <li>A alíquota de 2028 será recalculada com base na arrecadação de 2027.</li>
+ </ul>
+
+ <div class="next"><h3>Próximo passo: uma conversa</h3><p>Na indústria, o cadastro é só uma parte. Vale uma conversa para alinhar o que a empresa já estudou e se já fez um diagnóstico tributário. Na conversa inicial, a gente entende se a empresa já tomou algum crédito, em quais períodos e com quais teses, para não haver duplicidade. Tudo fica documentado desde o começo, e o diagnóstico tributário não tem custo. Se você é contador, a conversa pode ser com você e o seu cliente juntos.</p><a class="btn pri" data-wa="artigo" href="#">Conversar com o Thiago</a></div>
+
+ <div class="share"><b>Compartilhar</b><div class="sh"><a data-s="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-s="fb" href="#" target="_blank" rel="noopener">Facebook</a><button type="button" data-s="ig">Instagram</button><button type="button" data-s="copy">Copiar link</button></div><small class="shmsg" aria-live="polite"></small></div>
+ <div class="src"><h3>Fontes</h3><ul>
+  <li><a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria" target="_blank" rel="noopener">Ministério da Fazenda: cartilha da Receita Federal sobre a CBS (18/12/2026)</a></li>
+  <li><a href="https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm" target="_blank" rel="noopener">Planalto: Decreto nº 13.194/2026</a></li>
+  <li><a href="https://legis.senado.leg.br/norma/44503082" target="_blank" rel="noopener">Senado Federal (base de normas): Decreto nº 13.194/2026</a></li>
+  <li><a href="https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf" target="_blank" rel="noopener">Receita Federal e Comitê Gestor do IBS: Ato Conjunto RFB/CGIBS nº 4/2026</a></li>
+  <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027" target="_blank" rel="noopener">Agência Brasil: Senado aprova CBS de 10,5% para 2027 (09/12/2026)</a></li>
+ </ul></div>
+ <p class="disc">Conteúdo informativo. Cada empresa precisa analisar o próprio caso com a contabilidade.</p>
+</div></article>
+</div>
+
 <footer><div class="wrap">
  <a class="logo" href="#inicio"><svg viewBox="0 0 52 48" aria-hidden="true"><path fill="#35162d" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path fill="#fc5426" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g fill="#fff8eb"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg><span>Bate-Papo<br>Tributário</span></a>
  <a data-wa="geral" href="#">WhatsApp: (11) 97564-6916</a>
@@ -315,14 +491,27 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
   const h=location.hash.slice(1); const v=views.some(x=>x.dataset.view===h)?h:'inicio';
   for(const x of views)x.classList.toggle('on',x.dataset.view===v);
   
-  for(const a of document.querySelectorAll('nav a'))a.style.color=a.getAttribute('href')==='#'+v?'var(--or)':'';
+  for(const a of document.querySelectorAll('nav a'))a.style.color=a.getAttribute('href')==='#'+v?'var(--ort)':'';
   if(h&&h!=='inicio'||!h)window.scrollTo(0,0);
  };
  function setWa(a){a.href='https://wa.me/5511975646916?text='+encodeURIComponent(msg[a.dataset.wa]);a.rel='noopener'}
  const base='Olá, Thiago! Vim pelo Bate-Papo Tributário';
- const msg={geral:base+'.',parceiro:base+' e quero conversar sobre uma parceria.',empresa:base+' e quero entender como funciona o diagnóstico tributário para a minha empresa.',conexao:base+' e gostaria de uma apresentação a um profissional da rede.',mesa:base+' e quero sugerir um tema para a Mesa aberta.'};
+ const msg={geral:base+'.',parceiro:base+' e quero conversar sobre uma parceria.',empresa:base+' e quero entender como funciona o diagnóstico tributário para a minha empresa.',conexao:base+' e gostaria de uma apresentação a um profissional da rede.',mesa:base+' e quero sugerir um tema para a Mesa aberta.',artigo:base+', li uma matéria do site e quero conversar sobre um diagnóstico tributário.'};
  for(const a of document.querySelectorAll('[data-wa]'))setWa(a);
  for(const g of document.querySelectorAll('.ln')){let s='';for(const x of [49,146,243])for(let i=0;i<14;i++)s+=`<path d="M${x+i*7} 203v-${98+i*4.25}"/>`;g.innerHTML=s}
+
+ const shUrl=v=>'https://batepapotributario.github.io/#'+v;
+ for(const box of document.querySelectorAll('.share')){
+  const view=box.closest('[data-view]').dataset.view, title=box.closest('[data-view]').querySelector('h1').textContent, url=shUrl(view), msg=box.querySelector('.shmsg');
+  box.querySelector('[data-s="wa"]').href='https://wa.me/?text='+encodeURIComponent(title+' | Bate-Papo Tributário '+url);
+  box.querySelector('[data-s="fb"]').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+  const copy=async t=>{try{await navigator.clipboard.writeText(url);msg.textContent=t}catch(e){msg.textContent='Copie o link: '+url}};
+  box.querySelector('[data-s="copy"]').onclick=()=>copy('Link copiado.');
+  box.querySelector('[data-s="ig"]').onclick=async()=>{
+   if(navigator.share){try{await navigator.share({title,text:title+' | Bate-Papo Tributário',url});return}catch(e){if(e.name==='AbortError')return}}
+   copy('Link copiado. Agora é só colar no Instagram (Stories, Direct ou bio).');
+  };
+ }
  addEventListener('hashchange',show); show();
 }
 </script>
