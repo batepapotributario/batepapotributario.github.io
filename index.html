@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://batepapotributario.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#33162c">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Bate-Papo Tributário">
@@ -21,12 +21,12 @@
 <meta property="og:image:alt" content="Bate-Papo Tributário: Que parceria podemos construir juntos?">
 <meta name="twitter:card" content="summary_large_image">
 
-<meta name="claude:search" content="Site de uma página do Bate-Papo Tributário, um projeto de conversas sobre tributos. Tem uma página inicial e duas páginas próprias: uma só para quem quer ser parceiro de negócios e indicar empresas, com ganho recorrente, e outra só para empresários, com passos simples e botões de WhatsApp. Visual creme, laranja e roxo-escuro, com ilustrações de balões de diálogo. Também chamado de landing page de parceria.">
+<meta name="claude:search" content="Site do Bate-Papo Tributário, de Thiago Araújo, consultor tributário na RnR Advogados. Tem uma página inicial, uma página para parceiros de negócios, uma para empresas, a página Sobre mim, matérias com fontes oficiais e botões de WhatsApp. Visual branco, preto e cinza, com laranja nos destaques.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fcf8ef,#1d0c19);--alt:light-dark(#f3ece0,#2a1224);--ink:light-dark(#33162c,#f6eee4);--soft:light-dark(#6b5563,#cdb9c4);--line:light-dark(#e4d9ca,#43243b);--or:#fc5426;--ord:#c93d17;--ort:light-dark(#b5360f,#ff7a4f);--pt:light-dark(#33162c,#6a3560);--plum:#33162c;--card:light-dark(#fffdf8,#26101f)}
+:root{color-scheme:light;--bg:light-dark(#fcf8ef,#1d0c19);--alt:light-dark(#f3ece0,#2a1224);--ink:light-dark(#33162c,#f6eee4);--soft:light-dark(#6b5563,#cdb9c4);--line:light-dark(#e4d9ca,#43243b);--or:#fc5426;--ord:#c93d17;--ort:light-dark(#b5360f,#ff7a4f);--pt:light-dark(#33162c,#6a3560);--plum:#33162c;--card:light-dark(#fffdf8,#26101f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",Arial,sans-serif;overflow-x:clip}
@@ -43,7 +43,7 @@ a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 20px}
 
 /* ---- vida / animações ---- */
 #intro{display:none}
-html.intro #intro{display:grid;position:fixed;inset:0;z-index:50;place-items:center;background:#1d0c19;color:#f6eee4;text-align:center;animation:introOut .6s ease-in-out 1.6s forwards;cursor:pointer}
+html.intro #intro{display:grid;position:fixed;inset:0;z-index:50;place-items:center;background:#1d0c19;color:#f6eee4;text-align:center;animation:introOut .7s cubic-bezier(.7,0,.3,1) 4.4s forwards;cursor:pointer}
 html.intro body{overflow:hidden}
 #intro .in-box{animation:introIn .6s ease-out both}
 #intro .in-logo{width:84px;display:block;margin:0 auto 18px}
@@ -78,6 +78,9 @@ html.intro body{overflow:hidden}
 .golpe-aviso{max-width:1140px;margin:22px auto 0;padding:0 20px;font-size:14px;color:var(--soft);text-align:center}.golpe-aviso a{color:var(--ort)}
 .golpe-nota{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:15px}.golpe-nota a{color:var(--ort)}
 .chips-lead{color:var(--soft);font-size:18px;margin:14px 0 20px;max-width:34em}
+.who-sec{padding:0 0 56px}.who-wide{flex-direction:row!important;align-items:center;max-width:760px}
+.who-wide .who-img{flex:0 0 140px;aspect-ratio:auto!important;align-self:stretch;min-height:140px}.who-wide .who-img img{width:96px!important;height:96px!important}
+.who-wide div{padding:20px 22px!important}.who-wide h3{font-size:24px!important}
 .legalbar{background:var(--plum);display:flex;justify-content:center;gap:clamp(28px,8vw,120px);flex-wrap:wrap;padding:30px 20px 34px;margin-top:28px}
 .legalbar a{color:#f6eee4;text-decoration:none;font-size:17px}.legalbar a:hover{text-decoration:underline}
 footer:has(.legalbar){padding-bottom:0}
@@ -125,7 +128,7 @@ h1:not(.tw),h2:not(.tw){background:linear-gradient(100deg,currentColor 0%,curren
 @media(max-width:820px){.fwa{display:grid;place-items:center;position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#1f9d55;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:15;transition:transform .2s}.fwa:active{transform:scale(.94)}}
 @media (prefers-reduced-motion:reduce){.bub1,.bub2,.in-dots circle,.dots use{animation:none}.rv{opacity:1;transform:none;transition:none}.type .ch{opacity:1;animation:none}[data-view].on.enter{animation:none}.pyr2 .draw path{stroke-dasharray:none;stroke-dashoffset:0}}
 </style>
-<script>(function(){var rm=false,h='',seen=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches;h=location.hash.slice(1)}catch(e){}try{seen=sessionStorage.getItem('bpt_intro')==='1'}catch(e){}if(!rm&&(!h||h==='inicio')&&!seen)document.documentElement.classList.add('intro')})()</script>
+<script>(function(){var rm=false,h='',seen=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches;h=location.hash.slice(1)}catch(e){}try{seen=localStorage.getItem('bpt_intro')==='1'}catch(e){}if(!rm&&(!h||h==='inicio')&&!seen)document.documentElement.classList.add('intro')})()</script>
 </head>
 
 <style>
@@ -138,7 +141,7 @@ nav{margin-left:auto;display:flex;gap:26px}nav a{text-decoration:none;font-weigh
 @media(max-width:820px){header .wrap{flex-wrap:wrap;height:auto;padding-top:10px;row-gap:6px}nav{order:3;width:100%;margin-left:0;gap:22px;padding:2px 0 10px;overflow-x:auto}nav a{font-size:15px;white-space:nowrap}.wa{margin-left:auto}}
 </style>
 <body>
-<div id="intro" aria-hidden="true"><div class="in-box"><svg viewBox="0 0 52 48" class="in-logo"><path fill="#6a3560" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path fill="#fc5426" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g fill="#fff8eb" class="in-dots"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg><p>Seja bem-vindo ao</p><b>Bate-Papo <em>Tributário</em></b></div></div>
+<div id="intro" aria-hidden="true"><div class="in-box"><span class="in-ring" aria-hidden="true"></span><span class="in-scan" aria-hidden="true"></span><span class="in-scan up" aria-hidden="true"></span><span class="in-flash" aria-hidden="true"></span><svg viewBox="0 0 52 48" class="in-logo"><path class="b-back" fill="#3A3A3A" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path class="b-front" fill="#8C8C8C" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g fill="#FFFFFF" class="in-dots"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg><p>Seja bem-vindo ao</p><b>Bate-Papo <em>Tributário</em></b></div><button class="in-skip" type="button">Pular</button></div>
 <div id="readbar" aria-hidden="true"></div>
 <a id="fwa" class="fwa" data-wa="geral" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg></a>
 
@@ -274,20 +277,183 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
 .faq summary{cursor:pointer;font-weight:700;min-height:52px;display:flex;align-items:center}.faq p{margin:0 0 16px;color:var(--soft)}
 .sign{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--soft)}.sign b{color:var(--ink)}
 @media(max-width:820px){.big3{grid-template-columns:1fr}.hl{grid-template-columns:1fr;padding:26px}.vhero{padding:36px 0 28px}.sec2{padding:48px 0}}
+/* ===== versão sóbria com laranja de destaque ===== */
+:root{--bg:#FFFFFF;--alt:#F2F2F2;--ink:#141414;--soft:#515151;--line:#E1E1E1;--card:#FFFFFF;--or:#141414;--ord:#141414;--ort:#141414;--plum:#141414;--pt:#141414;--tt-hi:#9A9A9A}
+body{background:#FFFFFF;color:#141414}
+.pri{background:#c93d17!important;color:#FFFFFF!important}
+.sec{background:#141414!important;color:#FFFFFF!important}
+.teaser.dark,.path.dark,.hl,.end,.legalbar,.who-card .who-img{background:#141414!important;color:#FFFFFF!important}
+.teaser.dark p,.path.dark .sub,.hl p,.end p,.teaser.dark .go{color:#FFFFFF!important}
+.hl h2,.end h2{--tt-hi:#BDBDBD}
+.vhero h1 em,.hl h2 em,.end h2 em,.hero h1 em.shine{background:linear-gradient(100deg,#fc5426 0%,#fc5426 38%,#ffd6c2 50%,#fc5426 62%,#fc5426 100%)!important;background-size:260% 100%!important;-webkit-background-clip:text!important;background-clip:text!important}
+.hero h1 em,.vhero h1 em,.hl h2 em,.end h2 em{color:#fc5426}
+.hero h1 em:not(.shine),.hero h1 em:not(.shine) .ch{-webkit-text-fill-color:#fc5426!important}
+.logo{--lg-hi:#9A9A9A}#intro{background:#141414!important}#intro b{--lg-base:#FFFFFF;--lg-hi:#9A9A9A}#intro b em{-webkit-text-fill-color:#fc5426!important}#intro p{color:#D0D0D0!important}
+.reel{background:#141414!important;border-color:#141414!important}.reel .play{background:#2A2A2A!important}.reel .play b svg path{fill:#141414}
+.card svg,.pyr svg{filter:grayscale(1)}
+.tag,.kick,.rec b{color:#141414!important}
+.rec{border-left-color:#141414!important}
+.big3 i,.steps i{background:#141414!important;color:#FFFFFF!important}
+.alerta{background:#F2F2F2!important;border-color:#D0D0D0!important;border-left-color:#141414!important}
+.golpe-aviso a,.golpe-nota a,.art .back,.teaser .go{color:#141414!important}
+
+#readbar{background:#141414!important}
+.cont,.comm{background:#F2F2F2}
+.mini .ic{background:#F2F2F2!important;color:#141414!important}
+.chips span{background:#FFFFFF;border-color:#D0D0D0}
+.legalbar a{color:#FFFFFF!important}
+.sobre-top img{animation-name:ringG}@keyframes ringG{0%{box-shadow:0 0 0 0 rgba(20,20,20,.35)}70%{box-shadow:0 0 0 14px rgba(20,20,20,0)}100%{box-shadow:0 0 0 0 rgba(20,20,20,0)}}
+.logo svg,.in-logo{animation-name:logoGlowG}@keyframes logoGlowG{0%,100%{filter:drop-shadow(0 0 0 rgba(0,0,0,0))}50%{filter:drop-shadow(0 0 5px rgba(0,0,0,.25))}}
+
+/* ===== abertura com impacto ===== */
+html.intro #intro{overflow:hidden}
+#intro .in-box{animation:none!important;position:relative}
+#intro .in-logo{overflow:visible;width:96px;margin-bottom:22px}
+#intro .b-back{transform-box:fill-box;transform-origin:center;animation:bBack .75s cubic-bezier(.22,.61,.36,1) .1s both}
+#intro .b-front{transform-box:fill-box;transform-origin:30% 80%;animation:bFront .7s cubic-bezier(.34,1.56,.64,1) .35s both}
+#intro .in-dots{animation:none}#intro .in-dots circle{opacity:0;animation:dotIn .25s ease-out both,typing 1.2s ease-in-out infinite}
+#intro .in-dots circle:nth-child(1){animation-delay:.8s,1.05s}#intro .in-dots circle:nth-child(2){animation-delay:.92s,1.23s}#intro .in-dots circle:nth-child(3){animation-delay:1.04s,1.41s}
+@keyframes bBack{from{opacity:0;transform:translateX(40px) scale(.85);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@keyframes bFront{from{opacity:0;transform:scale(.3) rotate(-12deg)}to{opacity:1;transform:none}}
+@keyframes dotIn{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+#intro .in-ring{position:absolute;left:50%;top:48px;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:1.5px solid rgba(252,84,38,.55);box-shadow:0 0 30px rgba(252,84,38,.35),inset 0 0 20px rgba(252,84,38,.2);opacity:0;animation:ring1 1.4s cubic-bezier(.22,.61,.36,1) .45s both;pointer-events:none}
+@keyframes ring1{0%{opacity:0;transform:scale(.4)}25%{opacity:1}100%{opacity:0;transform:scale(3.2)}}
+#intro .in-scan{position:fixed;left:0;right:0;top:-2px;height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.85),transparent);box-shadow:0 0 18px rgba(255,255,255,.6);opacity:0;animation:scanDn .8s cubic-bezier(.6,0,.4,1) 3.45s both;pointer-events:none}
+@keyframes scan{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(100vh)}}
+#intro p{opacity:0;animation:upIn .6s ease-out 1.05s both}
+@keyframes upIn{from{opacity:0;transform:translateY(12px);letter-spacing:.2em}to{opacity:1;transform:none;letter-spacing:.02em}}
+#intro b .lt{display:inline-block;opacity:0;animation:ltIn .5s cubic-bezier(.22,.61,.36,1) both}
+#intro b .lt.sp{width:.28em}
+@keyframes ltIn{from{opacity:0;transform:translateY(18px) scale(.9);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes introOut{0%{opacity:1;transform:none}100%{opacity:0;visibility:hidden;transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){#intro *{animation:none!important;opacity:1!important}}
+#intro b{background:none!important;animation:none!important;-webkit-text-fill-color:#FFFFFF!important;color:#FFFFFF}#intro b em,#intro b em .lt{-webkit-text-fill-color:#fc5426!important;color:#fc5426}
+
+#intro .in-scan.up{top:auto;bottom:-2px;animation-name:scanUp}
+@keyframes scanDn{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:1;transform:translateY(50vh)}}
+@keyframes scanUp{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:1;transform:translateY(-50vh)}}
+#intro .in-flash{position:fixed;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent,#fff 30%,#fc5426 50%,#fff 70%,transparent);box-shadow:0 0 30px 6px rgba(252,84,38,.55),0 0 60px 12px rgba(255,255,255,.25);opacity:0;transform:scaleX(.2);animation:flash .55s ease-out 4.22s both;pointer-events:none}
+@keyframes flash{0%{opacity:0;transform:scaleX(.2)}30%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1.4) scaleY(30)}}
+html.intro #intro .in-scan{animation-fill-mode:both}
+
+/* ===== cabeçalho com o efeito da abertura ===== */
+header{overflow:hidden}
+.logo.hlg .hl-mark{background:none!important;animation:none!important;position:relative;display:inline-flex;width:40px;flex:none}
+.logo.hlg svg{width:40px;overflow:visible;animation:none!important}
+.logo.hlg .hl-txt{color:var(--ink);background:none!important;-webkit-text-fill-color:currentColor!important;animation:none!important}
+.logo.hlg .hl-em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:0;color:#c93d17;-webkit-text-fill-color:#c93d17!important;background:none!important;animation:none!important;display:inline}
+.logo.hlg .lt{display:inline-block;opacity:0}
+.logo.hlg .b-back,.logo.hlg .b-front{transform-box:fill-box;opacity:0}
+.logo.hlg .b-back{transform-origin:center}.logo.hlg .b-front{transform-origin:30% 80%}
+.logo.hlg .hl-dots circle{opacity:0;transform-box:fill-box;transform-origin:center}
+.logo.hlg .hl-ring{position:absolute;left:50%;top:45%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:1.5px solid rgba(201,61,23,.55);box-shadow:0 0 14px rgba(252,84,38,.3);opacity:0;pointer-events:none}
+.hl-go .logo.hlg .b-back{animation:bBack .75s cubic-bezier(.22,.61,.36,1) .05s both}
+.hl-go .logo.hlg .b-front{animation:bFront .7s cubic-bezier(.34,1.56,.64,1) .3s both}
+.hl-go .logo.hlg .hl-dots circle{animation:dotIn .25s ease-out both,typing 1.2s ease-in-out infinite}
+.hl-go .logo.hlg .hl-dots circle:nth-child(1){animation-delay:.75s,1s}.hl-go .logo.hlg .hl-dots circle:nth-child(2){animation-delay:.87s,1.18s}.hl-go .logo.hlg .hl-dots circle:nth-child(3){animation-delay:.99s,1.36s}
+.hl-go .logo.hlg .hl-ring{animation:hlRing 4s cubic-bezier(.22,.61,.36,1) .4s infinite}
+@keyframes hlRing{0%{opacity:0;transform:scale(.5)}8%{opacity:1}40%,100%{opacity:0;transform:scale(2.4)}}
+.hl-go .logo.hlg .lt{animation:ltIn .5s cubic-bezier(.22,.61,.36,1) both}
+.h-line{position:absolute;bottom:-1px;width:50%;height:2px;pointer-events:none;opacity:0;background:linear-gradient(90deg,transparent,#141414 60%,#c93d17)}
+.h-line.l{left:0;transform:translateX(-100%)}
+.h-line.r{right:0;transform:translateX(100%) scaleX(-1)}
+.h-flash{position:absolute;left:50%;bottom:-1px;width:160px;height:2px;margin-left:-80px;background:linear-gradient(90deg,transparent,#fc5426,transparent);box-shadow:0 0 14px 3px rgba(252,84,38,.45);opacity:0;pointer-events:none}
+.hl-go .h-line.l{animation:hLineL 6s cubic-bezier(.6,0,.4,1) 1.6s infinite}
+.hl-go .h-line.r{animation:hLineR 6s cubic-bezier(.6,0,.4,1) 1.6s infinite}
+.hl-go .h-flash{animation:hFlash 6s ease-out 1.6s infinite}
+@keyframes hLineL{0%{opacity:0;transform:translateX(-100%)}5%{opacity:1}14%{opacity:1;transform:translateX(0)}20%,100%{opacity:0;transform:translateX(0)}}
+@keyframes hLineR{0%{opacity:0;transform:translateX(100%) scaleX(-1)}5%{opacity:1}14%{opacity:1;transform:translateX(0) scaleX(-1)}20%,100%{opacity:0;transform:translateX(0) scaleX(-1)}}
+@keyframes hFlash{0%,13%{opacity:0;transform:scaleX(.2)}16%{opacity:1;transform:scaleX(1)}26%,100%{opacity:0;transform:scaleX(4)}}
+@media (prefers-reduced-motion:reduce){.logo.hlg *,.h-line,.h-flash{animation:none!important}.logo.hlg .lt,.logo.hlg .b-back,.logo.hlg .b-front,.logo.hlg .hl-dots circle{opacity:1!important}.h-line,.h-flash,.logo.hlg .hl-ring{display:none}}
+.logo.hlg .lt{background:none!important;-webkit-text-fill-color:currentColor!important;color:inherit!important}.logo.hlg .hl-em .lt{color:#c93d17!important;-webkit-text-fill-color:#c93d17!important}
+
+/* ===== menu à direita ===== */
+header{overflow:visible}
+header .wrap{flex-wrap:nowrap!important;height:68px!important;padding-top:0!important;position:relative}
+.logo{margin-right:auto!important;margin-left:0!important}
+.mbtn{margin-left:auto;width:44px;height:44px;border:1px solid #E2E2E2;border-radius:12px;background:#FFFFFF;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;padding:0;transition:border-color .2s,box-shadow .2s}
+.mbtn span{display:block;width:20px;height:2px;border-radius:2px;background:#141414;transition:transform .3s cubic-bezier(.22,.61,.36,1),opacity .2s,background .2s}
+.mbtn span:nth-child(2){width:14px;align-self:center;background:#c93d17}
+.mbtn:hover,.mbtn[aria-expanded="true"]{border-color:#c93d17;box-shadow:0 0 0 3px rgba(201,61,23,.12)}
+.mbtn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.mbtn[aria-expanded="true"] span:nth-child(2){opacity:0;transform:scaleX(0)}
+.mbtn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{position:absolute!important;right:20px;top:62px;display:flex!important;flex-direction:column;gap:2px;min-width:200px;padding:8px;margin:0!important;background:#FFFFFF;border:1px solid #E2E2E2;border-radius:16px;box-shadow:0 18px 40px rgba(20,20,20,.14);opacity:0;visibility:hidden;transform:translateY(-8px) scale(.97);transform-origin:top right;transition:opacity .22s,transform .28s cubic-bezier(.22,.61,.36,1),visibility 0s .28s;z-index:20}
+.mnav.open{opacity:1;visibility:visible;transform:none;transition:opacity .22s,transform .28s cubic-bezier(.22,.61,.36,1)}
+.mnav a{display:block;padding:12px 14px;border-radius:10px;font-size:16px!important;font-weight:500;color:#141414;text-decoration:none;opacity:0;transform:translateX(8px)}
+.mnav.open a{opacity:1;transform:none;transition:opacity .3s,transform .3s,background .2s}
+.mnav.open a:nth-child(2){transition-delay:.05s}.mnav.open a:nth-child(3){transition-delay:.1s}
+.mnav a:hover,.mnav a[aria-current="page"]{background:#F2F2F2;color:#c93d17}
+@media (prefers-reduced-motion:reduce){.mnav,.mnav a,.mbtn span{transition:none!important}}
+.h-clip{position:absolute;left:0;right:0;bottom:-1px;height:24px;overflow:hidden;pointer-events:none}.h-clip .h-line,.h-clip .h-flash{bottom:0}
+.mnav{left:auto!important;width:220px!important;max-width:calc(100vw - 40px)}.mnav a:hover,.mnav a[aria-current="page"]{color:#c93d17!important}
+.mnav{width:286px!important;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow-y:auto;overscroll-behavior:contain}
+.mnav a{padding:11px 14px}
+.mnav .mgrp{display:block;padding:12px 14px 4px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#515151;border-top:1px solid #EDEDED;margin-top:6px}
+.mnav .msub{font-size:15px!important;padding-left:22px;position:relative}
+.mnav .msub::before{content:"";position:absolute;left:12px;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:#c93d17}
+.mnav .mwa{color:#c93d17!important;font-weight:600}
+.mnav .mfoot{display:flex;flex-direction:column;border-top:1px solid #EDEDED;margin-top:6px;padding-top:4px}
+.mnav .mfoot a{font-size:13px!important;padding:8px 14px;color:#515151}
+.mnav.open .mgrp,.mnav.open .mfoot a{opacity:1}
+.mnav.open a{transition-delay:0s!important}
+/* conteúdos: transição mais rápida */
+.cont .rv{transition-duration:.42s,.42s!important;transition-delay:0s!important}
+.cont .grid4 .rv:nth-child(2){transition-delay:.06s!important}.cont .grid4 .rv:nth-child(3){transition-delay:.12s!important}
+.cont .rv i{transition-duration:.3s,.25s!important;transition-delay:.1s!important}
+.cont em{animation-duration:4.5s,.45s!important}
+.cont .card svg *{transition-duration:.35s!important}
+
+/* ===== ajustes do parecer ===== */
+.hero-lead{margin:14px 0 22px;max-width:34ch;font-size:18px;line-height:1.45;color:#515151}
+.vhero .lead2{margin-top:-6px;font-weight:600;color:#141414}
+.end .next{font-size:15px;opacity:.85;margin-top:-4px}
+#intro .in-skip{position:absolute;right:20px;bottom:calc(24px + env(safe-area-inset-bottom));background:transparent;border:1px solid rgba(255,255,255,.35);color:#FFFFFF;font:inherit;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer;opacity:0;animation:upIn .5s ease-out .6s both}
+#intro .in-skip:hover,#intro .in-skip:focus-visible{border-color:#fc5426;color:#fc5426}
+/* logo: entrada uma vez, sem repetição */
+.hl-go .logo.hlg .hl-dots circle{animation-iteration-count:1,3!important}
+.hl-go .logo.hlg .hl-ring{animation-iteration-count:1!important}
+.hl-go .h-line.l,.hl-go .h-line.r,.hl-go .h-flash{animation-iteration-count:1!important;animation-delay:1.4s!important;animation-duration:3s!important}
+@keyframes hLineL{0%{opacity:0;transform:translateX(-100%)}10%{opacity:1}28%{opacity:1;transform:translateX(0)}40%,100%{opacity:0;transform:translateX(0)}}
+@keyframes hLineR{0%{opacity:0;transform:translateX(100%) scaleX(-1)}10%{opacity:1}28%{opacity:1;transform:translateX(0) scaleX(-1)}40%,100%{opacity:0;transform:translateX(0) scaleX(-1)}}
+@keyframes hFlash{0%,26%{opacity:0;transform:scaleX(.2)}32%{opacity:1;transform:scaleX(1)}52%,100%{opacity:0;transform:scaleX(4)}}
+@keyframes hlRing{0%{opacity:0;transform:scale(.5)}20%{opacity:1}100%{opacity:0;transform:scale(2.4)}}
+/* laranja escuro sobre fundo cinza */
+em.on-gray{color:#c93d17!important;-webkit-text-fill-color:#c93d17!important;background:none!important;animation:emIn 1s cubic-bezier(.22,.61,.36,1) both!important}
+.cont em.on-gray{animation-duration:.45s!important}
+/* menu: links visíveis no computador */
+.dnav{display:none}
+@media (min-width:900px){.dnav{display:flex;gap:26px;margin-left:auto;margin-right:18px}.dnav a{text-decoration:none;font-weight:500;font-size:16px;color:#141414;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}.dnav a:hover,.dnav a[aria-current="page"]{color:#c93d17;border-bottom-color:#c93d17}.dnav+.mbtn{margin-left:0}}
 </style>
-<header><div class="wrap">
- <a class="logo" href="#inicio" aria-label="Bate-Papo Tributário, início"><svg viewBox="0 0 52 48" aria-hidden="true"><path fill="#35162d" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path fill="#fc5426" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g fill="#fff8eb"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg><span>Bate-Papo<br>Tributário</span></a>
- <nav aria-label="Seções"><a href="#parceria">Parceria</a><a href="#empresas">Empresas</a><a href="#sobre">Quem é</a></nav>
+<header><span class="h-clip" aria-hidden="true"><span class="h-line l" aria-hidden="true"></span><span class="h-line r" aria-hidden="true"></span><span class="h-flash" aria-hidden="true"></span></span><div class="wrap">
+ <a class="logo hlg" href="#inicio" aria-label="Bate-Papo Tributário, início"><span class="hl-mark" aria-hidden="true"><span class="hl-ring"></span><svg viewBox="0 0 52 48" overflow="visible"><path class="b-back" fill="#3A3A3A" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path class="b-front" fill="#8C8C8C" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g class="hl-dots" fill="#FFFFFF"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg></span><span class="hl-txt" aria-hidden="true">Bate-Papo<br><em class="hl-em">Tributário</em></span></a>
+ <nav class="dnav" aria-label="Principais"><a href="#parceria">Parceria</a><a href="#empresas">Empresas</a><a href="#sobre">Quem é</a></nav>
+ <button class="mbtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+ <nav id="mnav" class="mnav" aria-label="Menu do site">
+  <a href="#inicio">Início</a>
+  <a href="#parceria">Quero ser parceiro</a>
+  <a href="#empresas">Tenho uma empresa</a>
+  <span class="mgrp">Conteúdos</span>
+  <a class="msub" href="#artigo-parceria-contabil">Contabilidade em dia basta?</a>
+  <a class="msub" href="#artigo-reforma-2027-2033">PIS e Cofins acabam em janeiro</a>
+  <a class="msub" href="https://www.instagram.com/reel/DeibnuNtSxt/" target="_blank" rel="noopener">Reel: IBS e CBS ↗</a>
+  <span class="mgrp">Sobre</span>
+  <a href="#sobre">Quem é Thiago Araújo</a>
+  <a class="mwa" data-wa="reuniao" href="#" target="_blank" rel="noopener">Agende uma reunião</a>
+  <span class="mfoot"><a href="#privacidade">Privacidade e Segurança</a><a href="#termos">Termos e Condições</a></span>
+ </nav>
 </div></header>
 <div data-view="inicio" class="on">
 <section class="hero"><div class="wrap">
  <div>
   <h1 aria-label="Que parceria podemos construir juntos?">Que parceria podemos <em class="type">construir juntos?</em></h1>
+  <p class="lead hero-lead">Consultoria tributária complementar para empresas e parcerias com quem atende grupos empresariais.</p>
   <div class="ctas"><a class="btn pri" href="#parceria">Quero ser parceiro</a><a class="btn sec" href="#empresas">Tenho uma empresa</a></div>
-  <div class="who"><img class="av" src="thiago-av.jpg" alt="" width="56" height="56"><span><b>Thiago Araújo</b><br>Consultor tributário · <a class="lnk" href="https://br.linkedin.com/in/thiago-ara%C3%BAjo-reis-68494191">LinkedIn</a></span></div>
  </div>
  
 </div></section>
+<section class="who-sec"><div class="wrap"><a class="card who-card who-wide" href="#sobre"><span class="who-img" aria-hidden="true"><img src="thiago-av.jpg" alt="" width="120" height="120"></span><div><span class="tag">Consultor tributário · RnR Advogados</span><h3>Thiago Araújo</h3><small>Conhecer minha trajetória →</small></div></a></div></section>
+
 <section class="cont"><div class="wrap">
  <div class="top"><h2>Conteúdos <em>curtos e diretos</em></h2><a class="lnk" href="https://www.instagram.com/batepapotributario/">Ver todos no Instagram</a></div>
  <div class="grid4">
@@ -295,15 +461,14 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
    <span class="play" aria-hidden="true"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#a8320f"/></svg></b></span>
    <div><span class="tag">Reels</span><h3>CBS e IBS: a regulamentação da Reforma Tributária</h3><small>Assistir o vídeo no Instagram</small></div>
   </a>
-  <a class="card" href="#artigo-cadastros">
-   <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#e7dfd1"><g transform="translate(219 121) scale(.78) rotate(-13)"><g fill="#431837" stroke="#e7dfd1" stroke-width="1.5"><rect x="-122" y="-56" width="174" height="174" rx="6"/><rect x="-108" y="-68" width="174" height="174" rx="6"/><rect x="-94" y="-80" width="174" height="174" rx="6"/><rect x="-80" y="-92" width="174" height="174" rx="6"/><rect x="-66" y="-104" width="174" height="174" rx="6"/><rect x="-59" y="-110" width="174" height="174" rx="6"/></g><g transform="translate(36 -21)" fill="#fa5023"><path d="M-63 49L39 -62H63L-39 49Z"/><circle cx="-35" cy="-35" r="25"/><circle cx="34" cy="24" r="25"/></g></g></svg>
-   <div><span class="tag">Reforma Tributária</span><h3>IBS e CBS: por onde começar a revisão dos cadastros?</h3><small>Ler matéria →</small></div>
-  </a>
   <a class="card" href="#artigo-parceria-contabil">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#edd7be"><circle cx="265" cy="116" r="98" fill="#ffdfac"/><g fill="none" stroke="#361729" stroke-width="3"><path d="M75 214V132a79 79 0 0 1 158 0v82"/><path d="M87 214V132a79 79 0 0 1 158 0v82"/><path d="M99 214V132a79 79 0 0 1 158 0v82"/><path d="M111 214V132a79 79 0 0 1 158 0v82"/><path d="M123 214V132a79 79 0 0 1 158 0v82"/><path d="M135 214V132a79 79 0 0 1 158 0v82"/><path d="M147 214V132a79 79 0 0 1 158 0v82"/></g><circle cx="235" cy="88" r="34" fill="#361729"/><path d="M172 214V189a63 63 0 0 1 126 0V214Z" fill="#361729"/></svg>
-   <div><span class="tag">Gestão tributária</span><h3>Contabilidade e escritório tributário: quem faz o quê</h3><small>Ler matéria →</small></div>
+   <div><span class="tag">Gestão tributária</span><h3>Contabilidade em dia basta? Entenda o que o escritório tributário acrescenta</h3><small>Ler matéria →</small></div>
   </a>
-  <a class="card who-card" href="#sobre"><span class="who-img" aria-hidden="true"><img src="thiago-av.jpg" alt="" width="120" height="120"></span><div><span class="tag">Quem está por trás</span><h3>Quem é Thiago Araújo</h3><small>Conhecer →</small></div></a>
+  <a class="card" href="#artigo-reforma-2027-2033">
+   <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#e7dfd1"><g transform="translate(219 121) scale(.78) rotate(-13)"><g fill="#431837" stroke="#e7dfd1" stroke-width="1.5"><rect x="-122" y="-56" width="174" height="174" rx="6"/><rect x="-108" y="-68" width="174" height="174" rx="6"/><rect x="-94" y="-80" width="174" height="174" rx="6"/><rect x="-80" y="-92" width="174" height="174" rx="6"/><rect x="-66" y="-104" width="174" height="174" rx="6"/><rect x="-59" y="-110" width="174" height="174" rx="6"/></g><g transform="translate(36 -21)" fill="#fa5023"><path d="M-63 49L39 -62H63L-39 49Z"/><circle cx="-35" cy="-35" r="25"/><circle cx="34" cy="24" r="25"/></g></g></svg>
+   <div><span class="tag">Reforma Tributária</span><h3>PIS e Cofins acabam em janeiro: o que muda na sua empresa até 2033</h3><small>Ler matéria →</small></div>
+  </a>
  </div>
 </div></section>
 <section class="comm"><div class="wrap">
@@ -319,12 +484,13 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
  <span class="kick">Parceiro de negócios</span>
  <h1>Sua rede de contatos pode virar <em>uma parceria de negócios.</em></h1>
  <p class="lead">Parcerias transparentes, com potencial de ganhos recorrentes, para profissionais que atuam com grupos empresariais.</p>
+ <p class="lead lead2">Você apresenta, e o escritório faz a análise tributária complementar.</p>
  <div class="ctas" style="margin-bottom:26px"><a class="btn pri" data-wa="parceiro" href="#">Quero ser parceiro</a></div>
 </div></section>
 <section class="sec2 alt"><div class="wrap">
  <h2>Como funciona <em>a parceria</em></h2>
  <div class="big3">
-  <div><i>1</i><h3>A gente conversa</h3><p>Me conte como você atua e o que tem em mente. Não precisa ter uma empresa para indicar.</p></div>
+  <div><i>1</i><h3>A gente conversa</h3><p>Me conte como você atua e o que tem em mente. Não precisa ter uma indicação pronta.</p></div>
   <div><i>2</i><h3>A gente define a parceria</h3><p>Na reunião, vemos onde meu trabalho pode somar ao seu e combinamos como cada um vai participar.</p></div>
   <div><i>3</i><h3>Você acompanha do início ao fim</h3><p>Quando você indica uma empresa, eu cuido da parte técnica e você acompanha de perto todas as tratativas, da primeira conversa até a conclusão.</p></div>
  </div>
@@ -345,9 +511,11 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
   <details><summary>Como são definidos os termos da parceria?</summary><p>Na primeira reunião, a gente combina como a parceria vai funcionar, o papel de cada um e as condições comerciais. O que for acordado fica formalizado em contrato assinado pelas partes.</p></details>
  </div>
 </div></section>
+<section class="who-sec"><div class="wrap"><a class="card who-card who-wide" href="#sobre"><span class="who-img" aria-hidden="true"><img src="thiago-av.jpg" alt="" width="120" height="120"></span><div><span class="tag">Consultor tributário · RnR Advogados</span><h3>Thiago Araújo</h3><small>Conhecer minha trajetória →</small></div></a></div></section>
 <section class="end"><div class="wrap">
  <h2>Vamos construir <em>essa parceria?</em></h2>
  <p>O primeiro passo é uma mensagem. A gente conversa e combina tudo por escrito.</p>
+ <p class="next">Respondo pessoalmente e marcamos uma conversa.</p>
  <div class="ctas"><a class="btn pri" data-wa="parceiro" href="#">Quero ser parceiro</a></div>
 </div></section>
 </div>
@@ -380,64 +548,75 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
    <span class="play" aria-hidden="true"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#a8320f"/></svg></b></span>
    <div><span class="tag">Reels</span><h3>CBS e IBS: a regulamentação da Reforma Tributária</h3><small>Assistir o vídeo no Instagram</small></div>
   </a>
-  <a class="card" href="#artigo-cadastros">
-   <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#e7dfd1"><g transform="translate(219 121) scale(.78) rotate(-13)"><g fill="#431837" stroke="#e7dfd1" stroke-width="1.5"><rect x="-122" y="-56" width="174" height="174" rx="6"/><rect x="-108" y="-68" width="174" height="174" rx="6"/><rect x="-94" y="-80" width="174" height="174" rx="6"/><rect x="-80" y="-92" width="174" height="174" rx="6"/><rect x="-66" y="-104" width="174" height="174" rx="6"/><rect x="-59" y="-110" width="174" height="174" rx="6"/></g><g transform="translate(36 -21)" fill="#fa5023"><path d="M-63 49L39 -62H63L-39 49Z"/><circle cx="-35" cy="-35" r="25"/><circle cx="34" cy="24" r="25"/></g></g></svg>
-   <div><span class="tag">Reforma Tributária</span><h3>IBS e CBS: por onde começar a revisão dos cadastros?</h3><small>Ler matéria →</small></div>
-  </a>
   <a class="card" href="#artigo-parceria-contabil">
    <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#edd7be"><circle cx="265" cy="116" r="98" fill="#ffdfac"/><g fill="none" stroke="#361729" stroke-width="3"><path d="M75 214V132a79 79 0 0 1 158 0v82"/><path d="M87 214V132a79 79 0 0 1 158 0v82"/><path d="M99 214V132a79 79 0 0 1 158 0v82"/><path d="M111 214V132a79 79 0 0 1 158 0v82"/><path d="M123 214V132a79 79 0 0 1 158 0v82"/><path d="M135 214V132a79 79 0 0 1 158 0v82"/><path d="M147 214V132a79 79 0 0 1 158 0v82"/></g><circle cx="235" cy="88" r="34" fill="#361729"/><path d="M172 214V189a63 63 0 0 1 126 0V214Z" fill="#361729"/></svg>
-   <div><span class="tag">Gestão tributária</span><h3>Contabilidade e escritório tributário: quem faz o quê</h3><small>Ler matéria →</small></div>
+   <div><span class="tag">Gestão tributária</span><h3>Contabilidade em dia basta? Entenda o que o escritório tributário acrescenta</h3><small>Ler matéria →</small></div>
   </a>
-  <a class="card who-card" href="#sobre"><span class="who-img" aria-hidden="true"><img src="thiago-av.jpg" alt="" width="120" height="120"></span><div><span class="tag">Quem está por trás</span><h3>Quem é Thiago Araújo</h3><small>Conhecer →</small></div></a>
+  <a class="card" href="#artigo-reforma-2027-2033">
+   <svg viewBox="0 0 440 245" aria-hidden="true" style="background:#e7dfd1"><g transform="translate(219 121) scale(.78) rotate(-13)"><g fill="#431837" stroke="#e7dfd1" stroke-width="1.5"><rect x="-122" y="-56" width="174" height="174" rx="6"/><rect x="-108" y="-68" width="174" height="174" rx="6"/><rect x="-94" y="-80" width="174" height="174" rx="6"/><rect x="-80" y="-92" width="174" height="174" rx="6"/><rect x="-66" y="-104" width="174" height="174" rx="6"/><rect x="-59" y="-110" width="174" height="174" rx="6"/></g><g transform="translate(36 -21)" fill="#fa5023"><path d="M-63 49L39 -62H63L-39 49Z"/><circle cx="-35" cy="-35" r="25"/><circle cx="34" cy="24" r="25"/></g></g></svg>
+   <div><span class="tag">Reforma Tributária</span><h3>PIS e Cofins acabam em janeiro: o que muda na sua empresa até 2033</h3><small>Ler matéria →</small></div>
+  </a>
+  <a class="card who-card" href="#sobre"><span class="who-img" aria-hidden="true"><img src="thiago-av.jpg" alt="" width="120" height="120"></span><div><span class="tag">Consultor tributário · RnR Advogados</span><h3>Thiago Araújo</h3><small>Conhecer minha trajetória →</small></div></a>
  </div>
 </div></section>
 <section class="end"><div class="wrap">
  <h2>Vamos olhar <em>a sua empresa?</em></h2>
  <p>O primeiro passo é uma mensagem. A gente entende a sua empresa e você decide.</p>
+ <p class="next">Respondo pessoalmente e marcamos uma conversa.</p>
  <div class="ctas"><a class="btn pri" data-wa="empresa" href="#">Quero conversar</a></div>
 </div></section>
 </div>
-<div data-view="artigo-cadastros">
+<div data-view="artigo-reforma-2027-2033">
 <article class="art"><div class="wrap">
  <a class="back" href="#inicio">← Voltar</a>
  <span class="tag">Reforma Tributária</span>
- <h1>IBS e CBS: por onde começar a revisão dos cadastros?</h1>
- <p class="meta">Atualizado em 19/12/2026 · leitura de 4 minutos</p>
- <p class="lead">Em 1º de janeiro de 2027, a CBS entra no lugar do PIS e da Cofins. O cadastro de produtos e serviços da sua empresa já está pronto pra isso?</p>
+ <h1>PIS e Cofins acabam em janeiro: o que muda na sua empresa até 2033</h1>
+ <p class="meta">Atualizado em 17/12/2026 · leitura de 5 minutos</p>
+ <p class="lead">Em janeiro de 2027, a Reforma Tributária deixa de ser teste e começa a valer de verdade. A troca dos tributos acontece aos poucos, até 2033. Veja o calendário e o que já foi decidido pelo Senado, pelos tribunais e pela Receita Federal.</p>
 
- <h2>O que já está decidido</h2>
+ <h2>O calendário da transição</h2>
  <ul>
-  <li><b>A data:</b> a CBS começa a valer em 1º/01/2027. Nesse dia, o PIS e a Cofins deixam de existir, e o IPI fica zerado para quase todos os produtos.</li>
-  <li><b>A alíquota:</b> o Senado fixou a alíquota de referência da CBS em 10,5% para 2027. Em 2027 e 2028, a CBS fica 0,1 ponto menor para abrir espaço ao IBS. Na prática: CBS-padrão de 10,4% e IBS de 0,1%.</li>
-  <li><b>A nota fiscal:</b> desde 3/08/2026, a NF-e e a NFC-e precisam trazer os campos do IBS e da CBS. Empresas do Simples Nacional têm regra própria.</li>
-  <li><b>O código de cada item:</b> cada produto ou serviço na nota leva dois códigos novos. O CST diz a situação tributária (tributado, alíquota reduzida, isento…). O cClassTrib aponta a regra da lei que se aplica ao item.</li>
+  <li><b>2026, o ano de teste:</b> a CBS (0,9%) e o IBS (0,1%) aparecem na nota fiscal, sem pagamento para quem cumpre as obrigações.</li>
+  <li><b>2027:</b> a CBS substitui o PIS e a Cofins. O IPI vai a zero, menos para produtos com industrialização incentivada na Zona Franca de Manaus. Começa o Imposto Seletivo. O IBS fica em 0,1% em 2027 e 2028.</li>
+  <li><b>2029 a 2032:</b> o ICMS e o ISS diminuem aos poucos, para 90% em 2029, 80% em 2030, 70% em 2031 e 60% em 2032, enquanto o IBS cresce na mesma medida.</li>
+  <li><b>2033:</b> o ICMS e o ISS deixam de existir, e o IBS e a CBS passam a valer por completo.</li>
  </ul>
 
- <h2>Por onde começar a revisão</h2>
- <ol>
-  <li><b>NCM e descrição dos produtos.</b> É a partir do NCM que se identifica se o item tem alíquota reduzida ou zero. NCM errado leva a código errado.</li>
-  <li><b>CST e cClassTrib de cada item.</b> Confira se o sistema já tem os dois campos preenchidos e se eles batem com a tabela oficial mais recente.</li>
-  <li><b>Itens com tratamento diferente.</b> Muitos itens têm alíquota reduzida ou zero. Separe esses itens e confira um por um.</li>
-  <li><b>Clientes e fornecedores.</b> Empresas do Simples podem escolher pagar a CBS e o IBS fora do DAS. Isso muda o crédito de quem compra delas. Vale saber quem fez essa escolha.</li>
-  <li><b>Uma nota de teste.</b> Emita uma nota em ambiente de teste e confira se os campos saem certos antes de virar o ano.</li>
- </ol>
+ <h2>O que o Senado decidiu</h2>
+ <p>A Resolução do Senado nº 61/2026, publicada em 11/12/2026, fixou a alíquota de referência da CBS em 10,5% para 2027. Como 0,1 ponto fica reservado ao IBS em 2027 e 2028, a alíquota-padrão da CBS em 2027 é de 10,4%. Para 2028, o percentual será recalculado com base na arrecadação do primeiro ano.</p>
+
+ <h2>O que os tribunais disseram</h2>
+ <ul>
+  <li><b>TCU:</b> em outubro, o Tribunal de Contas da União calculou uma alíquota de referência de 11,3%. O Senado aprovou um percentual menor, de 10,5%.</li>
+  <li><b>STF:</b> em 16/12/2026, o relator, ministro Dias Toffoli, negou o pedido de confederações empresariais para adiar o início da cobrança da CBS e do IBS, previsto para 1º/01/2027. A decisão foi levada a referendo do Plenário, em sessão virtual de 17 a 18/12/2026.</li>
+ </ul>
+
+ <h2>O que a Receita Federal e o Comitê Gestor definiram</h2>
+ <ul>
+  <li><b>Regulamento da CBS:</b> o Decreto nº 13.194, de 02/12/2026, atualizou o regulamento, com regras sobre nota fiscal emitida com erro e sobre o controle de créditos do estoque existente quando a CBS começar.</li>
+  <li><b>Nota fiscal:</b> desde 3/08/2026, a NF-e e a NFC-e precisam trazer os campos do IBS e da CBS (Ato Conjunto RFB/CGIBS nº 4/2026).</li>
+  <li><b>IPI e Zona Franca:</b> a Receita abriu consulta pública, de 1º a 9/12/2026, sobre a lista de produtos que continuam com IPI a partir de 2027.</li>
+ </ul>
 
  <h2>O que ainda está em aberto</h2>
  <ul>
-  <li>A tabela de códigos (cClassTrib) continua sendo atualizada pela Receita e pelo Comitê Gestor do IBS. O cadastro precisa acompanhar.</li>
-  <li>A troca de uma nota emitida com erro foi prevista no regulamento, mas ainda depende de um ato conjunto da Receita Federal e do Comitê Gestor.</li>
-  <li>A alíquota de 2028 será recalculada com base na arrecadação de 2027.</li>
+  <li>Até a data desta matéria, o referendo do STF sobre o pedido de adiamento ainda estava em andamento.</li>
+  <li>A alíquota de 2028 ainda será recalculada.</li>
+  <li>A troca de nota emitida com erro depende de um ato conjunto da Receita Federal e do Comitê Gestor.</li>
  </ul>
 
- <div class="next"><h3>Próximo passo: uma conversa</h3><p>Antes de mexer no cadastro, vale uma conversa para alinhar onde a empresa está: o que já foi revisado, quais estudos já foram feitos e se já existe um diagnóstico tributário. Na conversa inicial, a gente entende se a empresa já tomou algum crédito, em quais períodos e com quais teses, para não haver duplicidade. Tudo fica documentado desde o começo. Se você é contador, a conversa pode ser com você e o seu cliente juntos.</p><a class="btn pri" data-wa="artigo" href="#">Conversar com o Thiago</a></div>
+ <div class="next"><h3>Próximo passo: uma conversa</h3><p>A Reforma muda a forma de calcular os tributos, de emitir nota e de aproveitar créditos. Vale uma conversa para alinhar o que a empresa já fez e se já existe um diagnóstico tributário. Na conversa inicial, a gente entende se a empresa já tomou algum crédito, em quais períodos e com quais teses, para não haver duplicidade. Tudo fica documentado desde o começo. Se você é contador, a conversa pode ser com você e o seu cliente juntos.</p><a class="btn pri" data-wa="artigo" href="#">Conversar com o Thiago</a></div>
 
  <div class="share"><b>Compartilhar</b><div class="sh"><a data-s="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-s="fb" href="#" target="_blank" rel="noopener">Facebook</a><button type="button" data-s="ig">Instagram</button><button type="button" data-s="copy">Copiar link</button></div><small class="shmsg" aria-live="polite"></small></div>
  <div class="src"><h3>Fontes</h3><ul>
-  <li><a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria" target="_blank" rel="noopener">Ministério da Fazenda: cartilha da Receita Federal sobre a CBS (18/12/2026)</a></li>
+  <li><a href="https://legis.senado.leg.br/norma/37959796/publicacao/37963893" target="_blank" rel="noopener">Senado Federal (base de normas): Emenda Constitucional nº 132/2023</a></li>
+  <li><a href="https://www12.senado.leg.br/noticias/materias/2024/12/16/novos-tributos-comecam-a-ser-testados-em-2026-e-transicao-vai-ate-2033" target="_blank" rel="noopener">Agência Senado: novos tributos começam a ser testados em 2026 e transição vai até 2033</a></li>
   <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027" target="_blank" rel="noopener">Agência Brasil: Senado aprova CBS de 10,5% para 2027 (09/12/2026)</a></li>
-  <li><a href="https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf" target="_blank" rel="noopener">Receita Federal e Comitê Gestor do IBS: Ato Conjunto RFB/CGIBS nº 4/2026 (cronograma das notas fiscais)</a></li>
-  <li><a href="https://www.nfe.fazenda.gov.br/portal/" target="_blank" rel="noopener">Portal Nacional da NF-e: Informe Técnico 2025.002 (tabelas de CST e cClassTrib)</a></li>
-  <li><a href="https://legis.senado.leg.br/norma/44503082" target="_blank" rel="noopener">Senado Federal (base de normas): Decreto nº 13.194/2026, que alterou o regulamento da CBS</a></li>
+  <li><a href="https://www.moneytimes.com.br/senado-aprova-relatorio-que-fixa-aliquota-de-105-para-cbs-ccgg/" target="_blank" rel="noopener">Money Times: Senado fixa 10,5%; TCU havia calculado 11,3% (09/12/2026)</a></li>
+  <li><a href="https://www.legisweb.com.br/noticia/?id=35280" target="_blank" rel="noopener">LegisWeb, com nota do STF: relator rejeita pedido para adiar a cobrança (17/12/2026)</a></li>
+  <li><a href="https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm" target="_blank" rel="noopener">Planalto: Decreto nº 13.194/2026</a></li>
+  <li><a href="https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf" target="_blank" rel="noopener">Receita Federal e Comitê Gestor do IBS: Ato Conjunto RFB/CGIBS nº 4/2026</a></li>
+  <li><a href="https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/" target="_blank" rel="noopener">Fenacon, com nota da Receita Federal: consulta pública sobre o IPI da Zona Franca (02/12/2026)</a></li>
  </ul></div>
  <p class="disc">Conteúdo informativo. Cada empresa precisa analisar o próprio caso com a contabilidade.</p>
 </div></article>
@@ -447,7 +626,7 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
 <article class="art"><div class="wrap">
  <a class="back" href="#inicio">← Voltar</a>
  <span class="tag">Gestão tributária</span>
- <h1>Contabilidade e escritório tributário: quem faz o quê</h1>
+ <h1>Contabilidade em dia basta? Entenda o que o escritório tributário acrescenta</h1>
  <p class="meta">Atualizado em 19/12/2026 · leitura de 5 minutos</p>
  <p class="lead">Se a sua empresa já tem contabilidade, para que conversar com um escritório tributário? A resposta curta: os dois olham para os mesmos tributos, mas de lugares diferentes. E um completa o outro.</p>
 
@@ -506,7 +685,7 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
 <div data-view="sobre">
 <article class="art sobre"><div class="wrap">
  <a class="back" href="#inicio">← Voltar</a>
- <div class="sobre-top"><img src="thiago-av.jpg" alt="Thiago Araújo" width="120" height="120"><div><span class="tag">Quem está por trás</span><h1>Thiago Araújo</h1><p class="meta">Consultor tributário na RnR Advogados</p></div></div>
+ <div class="sobre-top"><img src="thiago-av.jpg" alt="Thiago Araújo" width="120" height="120"><div><span class="tag">Sobre mim</span><h1>Thiago Araújo</h1><p class="meta">Consultor tributário na RnR Advogados</p></div></div>
 
  <h2>O que eu faço</h2>
  <p>Desde julho de 2023 sou consultor tributário na RnR Advogados, com atuação comercial em todo o Brasil. No dia a dia, faço a ponte entre as empresas e a equipe técnica do escritório: conduzo a reunião inicial, acompanho os diagnósticos tributários e cuido das parcerias com quem indica empresas.</p>
@@ -595,7 +774,7 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
 </div>
 
 <footer><div class="wrap">
- <a class="logo" href="#inicio"><svg viewBox="0 0 52 48" aria-hidden="true"><path fill="#35162d" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path fill="#fc5426" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g fill="#fff8eb"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg><span>Bate-Papo<br>Tributário</span></a>
+ <a class="logo" href="#inicio"><svg viewBox="0 0 52 48" aria-hidden="true"><path fill="#3A3A3A" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path fill="#8C8C8C" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g fill="#FFFFFF"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg><span>Bate-Papo<br>Tributário</span></a>
  <nav class="flinks" aria-label="Links do rodapé"><a href="#sobre">Quem é</a><span aria-hidden="true">·</span><a href="https://www.instagram.com/batepapotributario/" target="_blank" rel="noopener">Instagram</a><span aria-hidden="true">·</span><a href="https://br.linkedin.com/in/thiago-ara%C3%BAjo-reis-68494191" target="_blank" rel="noopener">LinkedIn</a></nav>
 </div>
  <p class="golpe-aviso"><b>Atenção a golpes:</b> eu nunca peço pagamento ou transferência e não trato valores por WhatsApp. <a href="#privacidade">Saiba mais</a></p>
@@ -635,11 +814,36 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
 
  for(const a of document.querySelectorAll('[data-go]'))a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.dataset.go);if(t)t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
 
+
+ /* letras da abertura */
+ (function(){const b=document.querySelector('#intro b');if(!b||!document.documentElement.classList.contains('intro'))return;let d=1.3;
+  const walk=(node,parentEm)=>{[...node.childNodes].forEach(n=>{if(n.nodeType===3){const frag=document.createDocumentFragment();for(const c of n.nodeValue){const sp=document.createElement('span');sp.className='lt'+(c===' '?' sp':'');sp.textContent=c===' '?'\u00a0':c;sp.style.animationDelay=d.toFixed(2)+'s';d+=0.045;frag.appendChild(sp)}n.parentNode.replaceChild(frag,n)}else walk(n,true)})};walk(b);})();
+
+ /* cabeçalho: letras + início após a abertura */
+ (function(){const t=document.querySelector('.logo.hlg .hl-txt');if(t){let d=.45;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();for(const ch of c.nodeValue){const sp=document.createElement('span');sp.className='lt';sp.textContent=ch;sp.style.animationDelay=d.toFixed(2)+'s';d+=.04;f.appendChild(sp)}c.parentNode.replaceChild(f,c)}else if(c.nodeName!=='BR')walk(c)})};walk(t)}
+  const go=()=>document.documentElement.classList.add('hl-go');
+  if(document.documentElement.classList.contains('intro')){const mo=new MutationObserver(()=>{if(!document.documentElement.classList.contains('intro')){mo.disconnect();go()}});mo.observe(document.documentElement,{attributes:true,attributeFilter:['class']})}else go();})();
+
+ /* menu à direita */
+ (function(){const b=document.querySelector('.mbtn'),n=document.getElementById('mnav');if(!b||!n)return;
+  const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')};
+  b.addEventListener('click',e=>{e.stopPropagation();set(!n.classList.contains('open'))});
+  n.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+  document.addEventListener('click',e=>{if(!n.contains(e.target))set(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){set(false);b.focus()}});
+  addEventListener('hashchange',()=>set(false));addEventListener('scroll',()=>set(false),{passive:true});
+  const mark=()=>{const h=(location.hash||'#inicio');n.querySelectorAll('a').forEach(a=>a.getAttribute('href')===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};mark();addEventListener('hashchange',mark);})();
+
+ /* parecer: pular abertura, laranja sobre cinza, link ativo no computador */
+ (function(){const sk=document.querySelector('#intro .in-skip');if(sk)sk.addEventListener('click',e=>{e.stopPropagation();document.getElementById('intro').click()});
+  const gray=()=>document.querySelectorAll('h2 em').forEach(e=>{let n=e,bg='';while(n&&n!==document.documentElement){const c=getComputedStyle(n).backgroundColor;if(c&&c!=='rgba(0, 0, 0, 0)'&&c!=='transparent'){bg=c;break}n=n.parentElement}if(/242, 242, 242/.test(bg))e.classList.add('on-gray')});
+  gray();addEventListener('hashchange',()=>setTimeout(gray,50));
+  const dn=document.querySelector('.dnav');const mk=()=>{const h=location.hash||'#inicio';dn&&dn.querySelectorAll('a').forEach(a=>a.getAttribute('href')===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};mk();addEventListener('hashchange',mk);})();
  /* ---- vida / animações ---- */
  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches, html=document.documentElement;
- const endIntro=()=>{if(!html.classList.contains('intro'))return;html.classList.remove('intro');try{sessionStorage.setItem('bpt_intro','1')}catch(e){};typeTitle()};
+ const endIntro=()=>{if(!html.classList.contains('intro'))return;html.classList.remove('intro');try{localStorage.setItem('bpt_intro','1')}catch(e){};typeTitle()};
  const intro=document.getElementById('intro');
- if(html.classList.contains('intro')){intro.addEventListener('click',endIntro);intro.addEventListener('animationend',e=>{if(e.animationName==='introOut')endIntro()});setTimeout(endIntro,2600)}
+ if(html.classList.contains('intro')){intro.addEventListener('click',endIntro);intro.addEventListener('animationend',e=>{if(e.animationName==='introOut')endIntro()});setTimeout(endIntro,5400)}
  let typed=false;
  function typeTitle(){const em=document.querySelector('.hero .type');if(!em||typed||RM)return;typed=true;const t=em.textContent;em.textContent='';em.setAttribute('aria-hidden','true');
   setTimeout(()=>{em.textContent=t;em.removeAttribute('aria-hidden');em.classList.add('shine')},(0.4+t.length*0.09+0.5)*1000);
@@ -656,7 +860,7 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;d
  }
  const fwa=document.getElementById('fwa'), rb=document.getElementById('readbar');
  const onView=()=>{const v=document.querySelector('[data-view].on');if(!v)return;const n=v.dataset.view;
-  fwa.dataset.wa=n==='parceria'?'parceiro':(n==='empresas'?'empresa':(n.startsWith('artigo')?'artigo':'geral'));setWa(fwa);
+  fwa.dataset.wa=n==='parceria'?'parceiro':(n==='empresas'?'empresa':(n.startsWith('artigo')?'artigo':(n==='sobre'?'reuniao':'geral')));setWa(fwa);
   rb.style.display=n.startsWith('artigo')?'block':'none';rb.style.width='0';
   if(!RM){v.classList.remove('enter');void v.offsetWidth;v.classList.add('enter')}
   if(n.startsWith('artigo'))startSeq(n);
