@@ -503,7 +503,7 @@ footer .logo span{display:none}
 <header><span class="h-clip" aria-hidden="true"><span class="h-line l" aria-hidden="true"></span><span class="h-line r" aria-hidden="true"></span><span class="h-flash" aria-hidden="true"></span></span><div class="wrap">
  <a class="logo hlg" href="#inicio" aria-label="Bate-Papo Tributário, início"><span class="hl-mark" aria-hidden="true"><span class="hl-ring"></span><svg viewBox="0 0 52 48" overflow="visible"><path class="b-back" fill="#3A3A3A" d="M22 19h18a11 11 0 0 1 0 22v6L28 41H22a11 11 0 0 1 0-22Z"/><path class="b-front" fill="#8C8C8C" d="M6 27C-6 17 3 2 14 2H27a13 13 0 0 1 0 26h-9L5 36Z"/><g class="hl-dots" fill="#FFFFFF"><circle cx="12" cy="15" r="2.4"/><circle cx="20" cy="15" r="2.4"/><circle cx="28" cy="15" r="2.4"/></g></svg></span><span class="hl-txt" aria-hidden="true">Bate-Papo<br><em class="hl-em">Tributário</em></span></a>
  <nav class="dnav" aria-label="Principais"><a href="#parceria">Parceria</a><a href="#empresas">Empresas</a><a href="#sobre">Sobre mim</a></nav>
- <button class="mbtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+ <button class="sbtn" type="button" aria-pressed="false" aria-label="Ligar o som do site"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3Z"/><path class="on" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 9l5 6M21 9l-5 6"/></svg></button><button class="mbtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
  <nav id="mnav" class="mnav" aria-label="Menu do site">
   <a href="#inicio">Início</a>
   <a href="#parceria">Quero ser parceiro</a>
@@ -1035,6 +1035,37 @@ footer .logo span{display:none}
    b.setAttribute('aria-pressed','true');b.querySelector('span').textContent='Som ligado';
   }catch(err){}
  });
+})();
+</script>
+<style id="som-efeitos">
+.sbtn{margin-left:auto;margin-right:8px;width:44px;height:44px;border:1px solid #E2E2E2;border-radius:12px;background:#FFFFFF;color:#141414;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:border-color .2s,color .2s}
+.sbtn+.mbtn{margin-left:0!important}
+.sbtn:hover,.sbtn:focus-visible{border-color:#fc5426;color:#fc5426}
+.sbtn .on{display:none}.sbtn[aria-pressed="true"] .on{display:inline}.sbtn[aria-pressed="true"] .off{display:none}
+.sbtn[aria-pressed="true"]{color:#fc5426;border-color:#fc5426}
+@media (min-width:900px){.sbtn{margin-left:0}}
+</style>
+<script>
+(function(){
+ var KEY='bpt_som',ctx=null,buf={},last=0,btn=document.querySelector('.sbtn');
+ function on(){try{return localStorage.getItem(KEY)==='1'}catch(e){return false}}
+ function setOn(v){try{localStorage.setItem(KEY,v?'1':'0')}catch(e){}paint();if(v)ensure()}
+ function paint(){if(!btn)return;var v=on();btn.setAttribute('aria-pressed',v?'true':'false');btn.setAttribute('aria-label',v?'Desligar o som do site':'Ligar o som do site')}
+ function ensure(){try{if(!ctx){var C=window.AudioContext||window.webkitAudioContext;if(!C)return;ctx=new C();
+   ['fx_pagina','fx_cartao'].forEach(function(n){fetch(n+'.mp3').then(function(r){return r.arrayBuffer()}).then(function(a){return ctx.decodeAudioData(a)}).then(function(b){buf[n]=b}).catch(function(){})})}
+  if(ctx.state==='suspended')ctx.resume()}catch(e){}}
+ function play(n,vol){if(!on()||!ctx||ctx.state!=='running'||!buf[n])return;var now=performance.now();if(n==='fx_cartao'&&now-last<140)return;if(n==='fx_cartao')last=now;
+  try{var s=ctx.createBufferSource(),g=ctx.createGain();g.gain.value=vol;s.buffer=buf[n];s.connect(g).connect(ctx.destination);s.start()}catch(e){}}
+ window.bptSom={setOn:setOn,on:on,ensure:ensure};
+ paint();
+ if(btn)btn.addEventListener('click',function(e){e.stopPropagation();setOn(!on())});
+ /* quem já ativou: destrava o áudio no primeiro toque */
+ ['pointerdown','keydown','touchstart'].forEach(function(ev){addEventListener(ev,function(){if(on())ensure()},{once:true,passive:true})});
+ /* o botão da abertura também liga o som do site */
+ var ib=document.querySelector('#intro .in-sound');if(ib)ib.addEventListener('click',function(){setTimeout(function(){setOn(ib.getAttribute('aria-pressed')==='true')},0)});
+ addEventListener('hashchange',function(){if(!document.documentElement.classList.contains('intro'))play('fx_pagina',.55)});
+ /* toque leve quando um cartão abre */
+ new MutationObserver(function(ms){ms.forEach(function(m){if(m.attributeName==='class'&&m.target.classList.contains('open')&&!m.target.__som&&m.target.classList.contains('card')){m.target.__som=1;play('fx_cartao',.35)}})}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});
 })();
 </script>
 </body>
