@@ -883,7 +883,8 @@ footer .logo span{display:none}
  for(const a of document.querySelectorAll('[data-wa]'))setWa(a);
  for(const g of document.querySelectorAll('.ln')){let s='';for(const x of [49,146,243])for(let i=0;i<14;i++)s+=`<path d="M${x+i*7} 203v-${98+i*4.25}"/>`;g.innerHTML=s}
 
- const shUrl=v=>'https://batepapotributario.com.br/#'+v;
+ const SHARE={'artigo-reforma-2027-2033':'cbs-e-ibs-comecam-em-marco-2027','artigo-parceria-contabil':'contabilidade-e-escritorio-tributario'};
+ const shUrl=v=>SHARE[v]?'https://batepapotributario.com.br/materias/'+SHARE[v]+'/':'https://batepapotributario.com.br/#'+v;
  for(const box of document.querySelectorAll('.share')){
   const view=box.closest('[data-view]').dataset.view, title=box.closest('[data-view]').querySelector('h1').textContent, url=shUrl(view), msg=box.querySelector('.shmsg');
   box.querySelector('[data-s="wa"]').href='https://wa.me/?text='+encodeURIComponent(title+' | Bate-Papo Tributário '+url);
